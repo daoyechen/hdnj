@@ -1,0 +1,49 @@
+{
+ "builder": "tools/build_index.py v1.0",
+ "generated": "2026-11-23T18:10:21+08:00",
+ "packages": {
+  "suwen": {
+   "name": "素问",
+   "条数": 1930,
+   "篇章": 81,
+   "版本": 2,
+   "注文": 0,
+   "异文条": 1275,
+   "sha256": "fb49935cc601de1bc3a991c74c681adc8c73ded6f817ce1ac48276480794518b",
+   "file": "data/suwen.json",
+   "file_sha256": "9d37239ae5fd7e9c289ff6602589a225d421286ce11c5bd603e9168a5df62cc4",
+   "file_bytes": 2082760
+  },
+  "lingshu": {
+   "name": "灵枢",
+   "条数": 841,
+   "篇章": 79,
+   "版本": 3,
+   "注文": 0,
+   "异文条": 0,
+   "sha256": "05fd4c51e3f7955e497581ee6bc290cace1974ae031ce1d808bc216e33186fd7",
+   "file": "data/lingshu.json",
+   "file_sha256": "7ab79cb313967f33aef40fe1094bdfec6055b0195705eb09813b98853ca5896f",
+   "file_bytes": 621620
+  },
+  "taisu": {
+   "name": "太素",
+   "条数": 1461,
+   "篇章": 172,
+   "版本": 0,
+   "注文": 1420,
+   "异文条": 0,
+   "sha256": "993b9fbfcf9bc278b119cd3e862a0107136814ab43c38e7aa9682f491efef4cc",
+   "file": "data/taisu.json",
+   "file_sha256": "84c22a07ed5bdbe17d04dfd2d6b80f204fa51176ac255f07803d5b66077230a8",
+   "file_bytes": 1467027
+  },
+  "zones": {
+   "name": "三区合并",
+   "sha256": "0858b333a7351b6e713737f43ea21e255cd9d4492e972e0c23edefc8b480ba44",
+   "file": "data/zones.json",
+   "file_sha256": "8efb8d8700b2ff79538f0fa523282a919b97328dc3286d1113663cd7ed74f8d3",
+   "file_bytes": 4171718
+  }
+ }
+}

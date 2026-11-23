@@ -1,0 +1,19 @@
+{
+ "db_total": 785,
+ "p8_total": 1539,
+ "p8_superset": true,
+ "missing_in_p8": 0,
+ "new_rows": 754,
+ "writable": 189,
+ "unmapped": 565,
+ "in_existing_flag_conflict": 0,
+ "p8_claim_type_dist": {
+  "篇次": 83,
+  "其他": 422,
+  "异文": 583,
+  "存佚": 19,
+  "异句": 404,
+  "音释": 28
+ },
+ "verdict": "OK"
+}

@@ -1,0 +1,13 @@
+{
+ "units": 173,
+ "canonical_total": 180,
+ "matched": 172,
+ "gaps": 8,
+ "by_type": {
+  "exact": 168,
+  "contains": 1,
+  "seq_infer": 3,
+  "none": 1
+ },
+ "undetermined_rate": 0.0058
+}

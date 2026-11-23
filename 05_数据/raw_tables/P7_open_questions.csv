@@ -1,0 +1,43 @@
+﻿id,question,affects,severity,evidence
+OQ-01,text_too_short: 2117 < 2500,素问 卷第十六 SS-BAIWEN-SJM,low,neijing.db review_queue item_id=1（kind=source_check，status=open），原文照录
+OQ-02,text_too_short: 2450 < 2500,素问 卷第十七 SS-BAIWEN-SJM,low,neijing.db review_queue item_id=2（kind=source_check，status=open），原文照录
+OQ-03,篇名不合：抽得「陰陰離合論篇第六」归一「阴阴离合论」 vs 骨架「阴阳离合论」,素问 SS-006 SS-BAIWEN-SJM,medium,neijing.db review_queue item_id=5（kind=chapter_align，status=open），原文照录
+OQ-04,篇名不合：抽得「䟽五過論篇第七十七」归一「䟽五过论」 vs 骨架「疏五过论」,素问 SS-077 SS-BAIWEN-SJM,medium,neijing.db review_queue item_id=9（kind=chapter_align，status=open），原文照录
+OQ-05,W2 覆盖率 0.898 < 0.90（G3）,素问 SS-001 SS-BAIWEN-SJM,low,neijing.db review_queue item_id=17（kind=passage_align，status=open），原文照录
+OQ-06,S3 篇题仅实录 15/81（各卷首篇 12 + 卷十一 72/73/74），余 66 篇 witness_title 留空：本体无目录，且禁以他本回填，待后续逐篇目视轮次补录,素问 SS-XIONGZONGLI-SHUGE/篇题 SS-XIONGZONGLI-SHUGE,medium,neijing.db review_queue item_id=494（kind=edition_id，status=open），原文照录
+OQ-07,卷十一首叶校刊衔第二行首二字为藏印所压，本轮读作「麓峰勿聽子熊宗立點校重刊」，首字待人判复核,素问 SS-XIONGZONGLI-SHUGE/卷十一校刊衔 SS-XIONGZONGLI-SHUGE,medium,neijing.db review_queue item_id=495（kind=edition_id，status=open），原文照录
+OQ-08,卷九首叶题柱上部磨损，「補註釋文」前缀据残存字形与各卷通例定，待人判,素问 SS-XIONGZONGLI-SHUGE/卷九卷题 SS-XIONGZONGLI-SHUGE,medium,neijing.db review_queue item_id=496（kind=edition_id，status=open），原文照录
+OQ-09,S3 行 23-24 字、W6 行 24-25 字为整列点数，容差 ±1；精确行款与版心刻工请人判复核（目视清单 V03/V04）,素问 P03-r2/行款容差,medium,neijing.db review_queue item_id=497（kind=edition_id，status=open），原文照录
+OQ-10,篇一题三本对照：L3 作「九锗十二原」，L1/L2 目录及 L1 卷一首叶作「九針十二原」；锗疑为鍼之转录误，未静默改,灵枢 LS-001 LS-SJM-WEB,medium,neijing_ls.db review_queue item_id=1（kind=chapter_align，status=open），原文照录
+OQ-11,篇六题：L1 目录与正文音释作「壽天剛柔」，L2 目录与 L3 作「壽夭剛柔」；照录并列，待裁,灵枢 LS-006 LS-SHUGE-24J,medium,neijing_ls.db review_queue item_id=2（kind=chapter_align，status=open），原文照录
+OQ-12,篇三十二题：L1 目录作「平人絕穀」，L2 目录作「平人絕骨」，L3 作「平人絕穀」；照录并列，待裁,灵枢 LS-032 LS-SHUGE-12J,medium,neijing_ls.db review_queue item_id=3（kind=chapter_align，status=open），原文照录
+OQ-13,篇五十一题：L1、L2 目录作「背腧」，L3 作「背俞」；照录并列,灵枢 LS-051 LS-SHUGE-24J,medium,neijing_ls.db review_queue item_id=4（kind=chapter_align，status=open），原文照录
+OQ-14,篇二十二题：L1、L2 目录作「癲狂病」，L3 作「癲狂」（无「病」字）；照录并列,灵枢 LS-022 LS-SHUGE-24J,medium,neijing_ls.db review_queue item_id=5（kind=chapter_align，status=open），原文照录
+OQ-15,L1 目录与正文卷次两系：自篇十八起正文卷号比目录少一（正文卷八音释列四時氣第十九，PDF p88），至篇八十正文卷第二十四与目录复合；本包 chapter_map 从目录，正文卷题逐条注于 note，见 dispute_log D-LS-02,灵枢 LS-SHUGE-24J LS-SHUGE-24J,medium,neijing_ls.db review_queue item_id=6（kind=edition_id，status=open），原文照录
+OQ-16,L1 篇十一经别起叶叶序异常：p61 已见经别正文，p62 左半见经别篇首段「络脉也凡此十五络者」，同页右半为卷五经脉音释；volume_map 卷六起页登记为 p61 并注明，未改序,灵枢 LS-SHUGE-24J LS-SHUGE-24J,low,neijing_ls.db review_queue item_id=7（kind=source_check，status=open），原文照录
+OQ-17,L1 卷二正文卷题书名待核：88 dpi 扫描图读作「黃帝素問靈樞經集註卷第二」（PDF p19 左半），与全书他卷题「黃帝內經靈樞」写法不同，未在 110 dpi 复核，登记待核,灵枢 LS-SHUGE-24J LS-SHUGE-24J,low,neijing_ls.db review_queue item_id=8（kind=source_check，status=open），原文照录
+OQ-18,繁简计数口径差异：任务书作問86/问9、經219/经37；本包对抽取全文实测为問85/问9、經208/经35（另：黃449/黄20、論27/论1、鍼243/针0、靈8/灵0）；差异疑为计数文本基不同，登记并列，见 dispute_log D-LS-06,灵枢 LS-SJM-WEB LS-SJM-WEB,low,neijing_ls.db review_queue item_id=9（kind=source_check，status=open），原文照录
+OQ-19,卷三卷首缺：该卷卷首平按明言本篇残脱、篇目亦不可考，正文据他书补入；目录题「陰陽大論」是否为原题待人工确认。,太素 TS-006 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=1（kind=chapter_align，status=open），原文照录
+OQ-20,卷八卷首缺：该卷卷首平按明言本篇残脱、篇目亦不可考，正文据他书补入；目录题「經脈連環」是否为原题待人工确认。,太素 TS-015 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=2（kind=chapter_align，status=open），原文照录
+OQ-21,卷十二卷首缺：该卷卷首平按明言本篇残脱、篇目亦不可考，正文据他书补入；目录题「營衛氣別」是否为原题待人工确认。,太素 TS-037 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=3（kind=chapter_align，status=open），原文照录
+OQ-22,卷二十九卷首缺：该卷卷首平按明言本篇残脱、篇目亦不可考，正文据他书补入；目录题「三氣」是否为原题待人工确认。,太素 TS-119 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=4（kind=chapter_align，status=open），原文照录
+OQ-23,目录题与正文题字面不一致：「真髒脈形」；正文题作「真臟脈形」（髒/臟异体） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-046 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=5（kind=chapter_align，status=open），原文照录
+OQ-24,目录题与正文题字面不一致：「疽痈逆順刺」；正文题作「疽癰逆順刺」（痈/癰简繁） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-082 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=6（kind=chapter_align，status=open），原文照录
+OQ-25,目录题与正文题字面不一致：「寒熱瘰疬」；正文题作「寒熱瘰癧」（疬/癧简繁） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-105 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=7（kind=chapter_align，status=open），原文照录
+OQ-26,目录题与正文题字面不一致：「脾瘅消渴」；正文题作「脾癉消渴」（瘅/癉） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-131 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=8（kind=chapter_align，status=open），原文照录
+OQ-27,目录题与正文题字面不一致：「膽瘅」；正文题作「膽癉」（瘅/癉） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-132 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=9（kind=chapter_align，status=open），原文照录
+OQ-28,目录题与正文题字面不一致：「喉痹嗌干」；正文题作「喉痹嗌乾」（干/乾） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-136 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=10（kind=chapter_align，status=open），原文照录
+OQ-29,目录题与正文题字面不一致：「療嗶」；正文题作「療噦」（嗶/噦字面不同，待判） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-149 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=11（kind=chapter_align，status=open），原文照录
+OQ-30,目录题与正文题字面不一致：「洩」；正文未见该字面题行，正文有「泄」字用例，待人工核题 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-154 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=12（kind=chapter_align，status=open），原文照录
+OQ-31,目录题与正文题字面不一致：「如蛊如妲病」；正文题作「如蠱如妲病」（蛊/蠱简繁） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-155 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=13（kind=chapter_align，status=open），原文照录
+OQ-32,目录题与正文题字面不一致：「刺腋痈數」；正文题作「刺腋癰數」（痈/癰简繁） 目录题照录不改，待人工判定异体/简繁或转录差异。,太素 TS-173 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=14（kind=chapter_align，status=open），原文照录
+OQ-33,"全佚卷（1,4,7,18,20）与卷十七残尾（篇目亦缺）的子目无目录记录，未建 chapter；待有目录或影像证据时补登。",太素 TS-001 TS-SJM-TEXT,medium,neijing_ts.db review_queue item_id=15（kind=chapter_align，status=open），原文照录
+OQ-34,京大影抄本卷数不记2卷（附：刺法、素问骨空论）不在 T1 附篇子目内，未建 chapter；其归属待主场裁定。,太素 TS-KYOTO-YC TS-KYOTO-YC,medium,neijing_ts.db review_queue item_id=16（kind=edition_id，status=open），原文照录
+OQ-35,仁和寺国宝本仅测得员数23卷，逐卷存缺未见于本轮实测页，未建 chapter_map；待逐卷目录公开或人工核查后补登。,太素 TS-NINNAJI-GB TS-NINNAJI-GB,medium,neijing_ts.db review_queue item_id=17（kind=edition_id，status=open），原文照录
+OQ-36,素问库 review_queue 中 variant_kind 未决 94 条：每条差异是转录误差还是版本差异未定，影响 L2 文本差异置信分层,素问 variant 层（94 条）,medium,neijing.db review_queue 实测：status=open 且 kind=variant_kind 共 94 条（另 resolved 380 条）
+OQ-37,素问影印见证篇题未录入：SS-GUCONGDE-FAC 与 SS-XIONGZONGLI-FAC 各 81/81 篇 witness_title 为空，SS-SUNZHAO-FAC 空 75/81，SS-XIONGZONGLI-SHUGE 空 66/81；篇题差异表 81 行中 69 行仅因缺题入表，字面异写信号被缺题噪声淹没，是否另开目视补录轮次待定,素问 chapter_title_variants 全表,medium,chapter_map 实测空题计数（本包 build 统计）；S3 部分另见 review_queue item_id=494
+OQ-38,库内字段与主场目视结论矛盾：neijing.db review_queue item_id=495 记 S3 卷十一校刊衔读作「麓峰勿聽子熊宗立點校重刊」，而 spec/70_pivot_diffmap.md §六 V02 已判定实为「鼇峰」（熊宗立号鼇峰），属转录层错误；本包只读不改库，待主场决定更正路径,素问 SS-XIONGZONGLI-SHUGE 题衔转录,medium,review_queue item_id=495 与 spec/70 §六 V02 对照
+OQ-39,太素篇题差异为 0 行是登记方式的产物：京大、武田两见证的 witness_title 沿用书简目目录题，并非独立转录，故太素在 L1 层暂无独立篇题证据；是否逐卷读图补录待定,太素 chapter_title_variants（0 行）,medium,neijing_ts.db chapter_map：三见证 witness_title 逐条相同（本包实测 variants=0）
+OQ-40,灵枢机读本 LS-SJM-WEB 的 chapter_map 卷次全为空（81/81），其分卷边界在本图谱中不可见；卷界对比只能靠两件影印本，是否给机读本补卷次标定待定,灵枢 volume_boundary_compare 中 LS-SJM-WEB 行,low,neijing_ls.db chapter_map 实测：LS-SJM-WEB witness_volume 全空
+OQ-41,素问 SS-GUCONGDE-FAC 对 SS-072、SS-073 两行 witness_volume 为空（presence=absent），而 SS-LINYI-SJM 同两篇入「遺編」、SS-BAIWEN-SJM 入卷第二十一：遗篇安置口径在覆盖率与卷界统计中的计法待主场统一,素问 SS-072、SS-073 卷界与覆盖,low,chapter_map 实测（本包 volume_boundary_compare 与 structure_matrix 原样导出）
+OQ-42,字段口径待确认：SS-XIONGZONGLI-FAC（W6）witness.has_xinzheng=0，但其版名含「校正」（京本校正註釋音文）；该字段指新校正层而非版名用字，属口径问题而非数据错误，待主场在审计时确认表述,素问 witness 表字段口径,low,neijing.db witness 表实测：SS-XIONGZONGLI-FAC has_xinzheng=0、has_annotation=1

@@ -1,0 +1,11 @@
+{
+ "passages": 1930,
+ "no_pair": 0,
+ "recomputed_blocks_text": 4190,
+ "recomputed_blocks_punct": 10610,
+ "variant_rows": 2840,
+ "variant_without_block": 30,
+ "pages_claim": 3349,
+ "delta_vs_page_claim": 841,
+ "note": "复算口径为「同 passage 内 W1×W2、剥标点后、difflib 非 equal 段数」，与交付页 3349 的生成脚本若不同，差额须逐 passage 归因，不得直接改数"
+}

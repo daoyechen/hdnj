@@ -1,0 +1,908 @@
+{
+ "schema_version": 1,
+ "entities": [
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/灵枢/黄帝素问灵枢经.12巻—2015 -宋史崧校释_明嘉靖时期刊本.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/灵枢/黄帝素问灵枢经.12巻—2015 -宋史崧校释_明嘉靖时期刊本.pdf",
+   "name": "黄帝素问灵枢经.12巻—2015 -宋史崧校释_明嘉靖时期刊本.pdf",
+   "size": 121840732,
+   "md5": "84d1a2da2da81ea6fd4d55190b05aded",
+   "sha256": "48506a117591e9ac1ea7fd84f63b356ddf474feeba143576d5ba4275d803bae8",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "灵枢",
+    "edition": "明嘉靖十二年刊 十二卷 史崧校释本",
+    "witness": "L2",
+    "evidence": "原刻影印；L2；版本证据；库内 sha256 48506a11…，实体此前只在执行端"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/_排除件_哈佛藏_万历医统正脉丛书本_非顾从德本.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/_排除件_哈佛藏_万历医统正脉丛书本_非顾从德本.pdf",
+   "name": "_排除件_哈佛藏_万历医统正脉丛书本_非顾从德本.pdf",
+   "size": 63521641,
+   "md5": "d9ecb85bb8091ea221d1483eed74e51d",
+   "sha256": "62ce719eb5aed51eecf2639f1da6a706e9bb8968e432ecffb1c488e4f02b608e",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "万历《古今医统正脉全书》丛书本（哈佛藏）",
+    "witness": "",
+    "evidence": "原刻影印；排除件；同名异本，非顾从德本，只作反例，不得充底本"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/故宫_故善007799_第1册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/故宫_故善007799_第1册.pdf",
+   "name": "故宫_故善007799_第1册.pdf",
+   "size": 43218012,
+   "md5": "85b48ba0791352a398f5617667b74996",
+   "sha256": "cad3dca05fcc9d7cf849c2bc6bc8b7f16e735e8bc2b937f47316318404b94338",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "顾从德覆宋刊本·台北故宫藏本 第1册",
+    "witness": "S4-故1",
+    "evidence": "原刻影印；S4-故1；版本证据（部分）；仅第 1 册，卷一首叶所在，非全帙"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/新刊补注释文黄帝内经素问.十二卷.唐.王冰.注.宋.林亿.校.明成化十年熊宗立种德堂刊本.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/新刊补注释文黄帝内经素问.十二卷.唐.王冰.注.宋.林亿.校.明成化十年熊宗立种德堂刊本.pdf",
+   "name": "新刊补注释文黄帝内经素问.十二卷.唐.王冰.注.宋.林亿.校.明成化十年熊宗立种德堂刊本.pdf",
+   "size": 469524220,
+   "md5": "2a7a1174b69c5d1f71fc863d751655c8",
+   "sha256": "2a9756ec199f6cc6708450e8de4d4cb275196e089e2182f58c8cafa474ad5d1f",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "熊宗立种德堂十二卷本（明成化十年）",
+    "witness": "S3",
+    "evidence": "原刻影印；S3；版本证据；库内 sha256 2a9756ec…"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/重广补注黄帝内经素问.二十四卷.唐.王冰注.宋.林亿等奉敕校正.孙兆.重改误.明代影宋刊本.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/重广补注黄帝内经素问.二十四卷.唐.王冰注.宋.林亿等奉敕校正.孙兆.重改误.明代影宋刊本.pdf",
+   "name": "重广补注黄帝内经素问.二十四卷.唐.王冰注.宋.林亿等奉敕校正.孙兆.重改误.明代影宋刊本.pdf",
+   "size": 994313772,
+   "md5": "4a9903d2aa3d0271dd1260b612f129a8",
+   "sha256": "a87e349096bbddf5bfe6a096729495d9623a6b21b5152b7ad8f266f8095e3687",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "孙兆重改误本（明代影宋刊）",
+    "witness": "S5",
+    "evidence": "原刻影印；S5；版本证据；库内 sha256 a87e3490…"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/重广补注黄帝内经素问.二十四卷.唐.王冰注.明嘉靖二十九年顾从德覆宋刊本.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/重广补注黄帝内经素问.二十四卷.唐.王冰注.明嘉靖二十九年顾从德覆宋刊本.pdf",
+   "name": "重广补注黄帝内经素问.二十四卷.唐.王冰注.明嘉靖二十九年顾从德覆宋刊本.pdf",
+   "size": 989837369,
+   "md5": "1d67676eab2f5fda27370857f73226c2",
+   "sha256": "ad865150232e2bf1ddf9e26db73ccdd5071f1dac2474a0b9f1d0987dec1843c4",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "顾从德覆宋刊本（明嘉靖二十九年，四部丛刊系）",
+    "witness": "S4",
+    "evidence": "原刻影印；S4；版本证据；本项目主力影印，与 S5 同版系"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/重广补注黄帝内经素问.二十四卷—2016 -唐.王冰注_明嘉靖二十九年顾从德覆宋刊本.杨守敬手书题记.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/重广补注黄帝内经素问.二十四卷—2016 -唐.王冰注_明嘉靖二十九年顾从德覆宋刊本.杨守敬手书题记.pdf",
+   "name": "重广补注黄帝内经素问.二十四卷—2016 -唐.王冰注_明嘉靖二十九年顾从德覆宋刊本.杨守敬手书题记.pdf",
+   "size": 303489447,
+   "md5": "3887c8dbf792e2ac734e79f2fe39256c",
+   "sha256": "e37b50407227f8ddfaf7c9c5b99cfda94999b4d94d3d0d5fa4c6717d45f3cbeb",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "顾从德覆宋刊本·杨守敬手书题记本",
+    "witness": "S4-印",
+    "evidence": "原刻影印；S4-印；版本证据；同版异印，库内 sha256 e37b5040…"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/梅花版古籍丛书 黄帝内经素问.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/梅花版古籍丛书 黄帝内经素问.pdf",
+   "name": "梅花版古籍丛书 黄帝内经素问.pdf",
+   "size": 21901924,
+   "md5": "76ec4fb65bcfeac8321cdb766d2e3517",
+   "sha256": "6214a53c9fb9a46451057ffe56e474ded6c2c54418563c3880124110a36261ac",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "—",
+    "edition": "顾从德本排印点校本（梅花版，人卫 1963）",
+    "witness": "",
+    "evidence": "排印点校；排印点校；非版本证据；注文层完整，可作王冰注转录底稿"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/太素/黄帝内经太素 30卷附遗文一卷北京：人民卫生出版社1955 -（隋）杨上善著_10226235 (Z-Library).pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/太素/黄帝内经太素 30卷附遗文一卷北京：人民卫生出版社1955 -（隋）杨上善著_10226235 (Z-Library).pdf",
+   "name": "黄帝内经太素 30卷附遗文一卷北京：人民卫生出版社1955 -（隋）杨上善著_10226235 (Z-Library).pdf",
+   "size": 32080660,
+   "md5": "b641ab8063972d7d07272e463ade7fe7",
+   "sha256": "927b000ae6d0aa56e5794337b820a675635781192410033306bfe0bef95783d2",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "太素",
+    "edition": "萧延平兰陵堂刻本影印（人卫 1955）",
+    "witness": "A1",
+    "evidence": "原刻影印；A1；版本证据（近代刻本）；例言署「黃陂蕭延平北承甫識」，太素首件原刻影印"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/黄帝内经素问 (（唐）王冰撰) (Z-Library).pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/黄帝内经素问 (（唐）王冰撰) (Z-Library).pdf",
+   "name": "黄帝内经素问 (（唐）王冰撰) (Z-Library).pdf",
+   "size": 22894006,
+   "md5": "9b07ac7aafa8c1a16d91519003afd3b8",
+   "sha256": "643f8096755103782f5681a4cf270e0518e003a6dd01b5ab429c0bcaeb625aba",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "—",
+    "edition": "顾从德本排印点校本（同梅花版异印）",
+    "witness": "",
+    "evidence": "排印点校；排印点校；与梅花版同书异印，彩色扫描"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/黄帝内经素问 24卷北京：人民卫生出版社1956 -（唐）王冰著；（宋）林忆校正_10225089 (Z-Library).pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/黄帝内经素问 24卷北京：人民卫生出版社1956 -（唐）王冰著；（宋）林忆校正_10225089 (Z-Library).pdf",
+   "name": "黄帝内经素问 24卷北京：人民卫生出版社1956 -（唐）王冰著；（宋）林忆校正_10225089 (Z-Library).pdf",
+   "size": 22400053,
+   "md5": "c30ccf7873f4df84ead8d0224439674c",
+   "sha256": "92bc712d3962b18ddfd18e95f0f21c1b07bfc93cb21b91cd361b6d8ed2bf240a",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "顾从德覆宋本影印（人卫 1956）",
+    "witness": "",
+    "evidence": "原刻影印；版本证据（影印）；与 S4 同版系，不新增谱系位"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/黄帝内经素问译释 第2版上海：上海科学技术出版社1959 -南京中医学院医经教研组编著_10224983 (Z-Library).pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/黄帝内经素问译释 第2版上海：上海科学技术出版社1959 -南京中医学院医经教研组编著_10224983 (Z-Library).pdf",
+   "name": "黄帝内经素问译释 第2版上海：上海科学技术出版社1959 -南京中医学院医经教研组编著_10224983 (Z-Library).pdf",
+   "size": 32226634,
+   "md5": "53655e2651b660188c1d57171049345c",
+   "sha256": "dbdaef7b45cbecf3148af860b8ba38139b3bdd2109bed28cccf8f7e8a3d3bf52",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "—",
+    "edition": "现代译释（1959 年上海科技版）",
+    "witness": "",
+    "evidence": "排印点校；非版本；现代著作，无版本学价值"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/黄帝内经（精注全译）（全六册）by-崇贤书院.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/黄帝内经（精注全译）（全六册）by-崇贤书院.pdf",
+   "name": "黄帝内经（精注全译）（全六册）by-崇贤书院.pdf",
+   "size": 79351497,
+   "md5": "208b30dc86796a809161bf0d9cfe8bb3",
+   "sha256": "3c4c78f0262d66cb9a89c7f1f0f02ab63ff2ed114c6da41acd33d83ffc52bf6d",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "—",
+    "edition": "现代译注（崇贤书院）",
+    "witness": "",
+    "evidence": "排印点校；非版本；现代著作，无版本学价值"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/灵枢经-唐-王冰.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/灵枢经-唐-王冰.txt",
+   "name": "灵枢经-唐-王冰.txt",
+   "size": 171651,
+   "md5": "947f30728f0fa5c0039d785601018177",
+   "sha256": "cd151d55a4ff4251a26ab5f019b76dfc145deedc55eb00f7e09b94c680dab8f7",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "灵枢",
+    "edition": "灵枢经-唐-王冰",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/灵枢经脉翼-明-夏英.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/灵枢经脉翼-明-夏英.txt",
+   "name": "灵枢经脉翼-明-夏英.txt",
+   "size": 47755,
+   "md5": "3ed0016655cdb8c8074224da890a8902",
+   "sha256": "7df4f57c895cfe599a757b1c6db49fc334c06594046d53bfc8a53e6a514409f1",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "灵枢",
+    "edition": "灵枢经脉翼-明-夏英",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/素问灵枢类纂约注-清-汪琥辨.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/素问灵枢类纂约注-清-汪琥辨.txt",
+   "name": "素问灵枢类纂约注-清-汪琥辨.txt",
+   "size": 202731,
+   "md5": "d7396992cd514e5544ba39c6f7275a73",
+   "sha256": "bc2ae6f95612bd0eae35f6a3c600491f614a25a25c23dc3f16bd08d020c5dc6a",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "灵枢",
+    "edition": "素问灵枢类纂约注-清-汪琥辨",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/黄帝内经灵枢-战国-佚名.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/黄帝内经灵枢-战国-佚名.txt",
+   "name": "黄帝内经灵枢-战国-佚名.txt",
+   "size": 166342,
+   "md5": "14260b8bf000a200de425e8df1e9ef93",
+   "sha256": "e8f1ef62e9397e5aae571660811e69c46c73d4be17267c9e35269e255ab9f917",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "灵枢",
+    "edition": "黄帝内经灵枢-战国-佚名",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/黄帝内经灵枢集注-清-张志聪.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/灵枢/黄帝内经灵枢集注-清-张志聪.txt",
+   "name": "黄帝内经灵枢集注-清-张志聪.txt",
+   "size": 603204,
+   "md5": "bb3dee51e22bd14d7bb99df22d2200f2",
+   "sha256": "2891fe9938d98825f553a0352f1d989369938d1eea166e9518cae66f249f3cc2",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "灵枢",
+    "edition": "黄帝内经灵枢集注-清-张志聪",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/内经博议-清-罗美.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/内经博议-清-罗美.txt",
+   "name": "内经博议-清-罗美.txt",
+   "size": 174843,
+   "md5": "9ee9dec08bf71843183287fbe7b2fc7b",
+   "sha256": "179ab37c4071651d84dff23858033eea636a1233424da440cf3d24965f3dbfb9",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "内经博议-清-罗美",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/内经知要-宋-李中梓.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/内经知要-宋-李中梓.txt",
+   "name": "内经知要-宋-李中梓.txt",
+   "size": 138232,
+   "md5": "3a49803552ea6f703b0019b4ff8cad92",
+   "sha256": "f13d10801b6c2808145f0c10df46f695337c4f767947c37ddcfb088088754266",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "内经知要-宋-李中梓",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/内经药瀹-清-张骥.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/内经药瀹-清-张骥.txt",
+   "name": "内经药瀹-清-张骥.txt",
+   "size": 232774,
+   "md5": "3089f626a34691679ae0ffd4286a7ea2",
+   "sha256": "f33a64000bf2517c0bb5c4fddb2003ecfe68e47b1439242bb9b2b68d8597ff4d",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "内经药瀹-清-张骥",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/内经评文-清-周学海.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/内经评文-清-周学海.txt",
+   "name": "内经评文-清-周学海.txt",
+   "size": 190930,
+   "md5": "f5c345fb94fe505483eee30b4ce74857",
+   "sha256": "b30b85bfce261db76de5aa9b0e9e0d78234498f6e6fd158c2dc956ee2376ea9d",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "内经评文-清-周学海",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/素问六气玄珠密语-唐-王冰.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/素问六气玄珠密语-唐-王冰.txt",
+   "name": "素问六气玄珠密语-唐-王冰.txt",
+   "size": 161291,
+   "md5": "dd20efd03f46388859d531c7a18dcc48",
+   "sha256": "bbeb7aa32a3167fd0ffbac75df7c854109574c8e2540fed81d32c7854de84818",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问六气玄珠密语-唐-王冰",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/素问玄机原病式-金-刘完素.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/素问玄机原病式-金-刘完素.txt",
+   "name": "素问玄机原病式-金-刘完素.txt",
+   "size": 61201,
+   "md5": "802e44135be3e33c457119ffdadc02db",
+   "sha256": "b7c95c140a7c72d7fb3601993bfbb4c04f259c97dc038878c1da28693093dedd",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问玄机原病式-金-刘完素",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/素问病机气宜保命集-金-刘完素.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/素问病机气宜保命集-金-刘完素.txt",
+   "name": "素问病机气宜保命集-金-刘完素.txt",
+   "size": 147333,
+   "md5": "8f0ca7abca1979819d0ad3e691387c04",
+   "sha256": "b16300953363cf824b09af2ac39fbec70114da97f249000a8dc90359dc0235f4",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问病机气宜保命集-金-刘完素",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/素问经注节解-清-姚止庵.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/素问经注节解-清-姚止庵.txt",
+   "name": "素问经注节解-清-姚止庵.txt",
+   "size": 727370,
+   "md5": "cf239a8600f59d021191583e5249cbe7",
+   "sha256": "e7029770b8458de895f59b6e9927fd1b29f4ce6dd82628871b1356eb63680a3c",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问经注节解-清-姚止庵",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/读素问钞-元-滑寿.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/读素问钞-元-滑寿.txt",
+   "name": "读素问钞-元-滑寿.txt",
+   "size": 239423,
+   "md5": "ecf58312a19698864f0294e67fc2d728",
+   "sha256": "f8ccbf19900e0f131c877645a149b86c5899216f41cd718db92ca2a0dc384692",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "读素问钞-元-滑寿",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经太素-唐-杨上善.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经太素-唐-杨上善.txt",
+   "name": "黄帝内经太素-唐-杨上善.txt",
+   "size": 847138,
+   "md5": "981a83587ced70f64b056bacfe247077",
+   "sha256": "6dc4d9f68cc63d7c1167a9d4aaa432b5a58050c3f42620f5cc0df63718128e1a",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "黄帝内经太素-唐-杨上善",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问-唐-王冰次.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问-唐-王冰次.txt",
+   "name": "黄帝内经素问-唐-王冰次.txt",
+   "size": 231984,
+   "md5": "1b4159864ac2cdd79e7648121d40ba00",
+   "sha256": "ec9b6882d9e7f064a4510ce2bb40c521723c7aed9565b321c2bddda2da79ab32",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "黄帝内经素问-唐-王冰次",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问-战国-佚名.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问-战国-佚名.txt",
+   "name": "黄帝内经素问-战国-佚名.txt",
+   "size": 215876,
+   "md5": "76ebbb98d254d72c52a974fd74789fb2",
+   "sha256": "edba31c75f4bbbd112eb1204b043e67ad68b5c1e6ea9dcba932a4780d1a41904",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "黄帝内经素问-战国-佚名",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问校义-清-胡澍学.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问校义-清-胡澍学.txt",
+   "name": "黄帝内经素问校义-清-胡澍学.txt",
+   "size": 23573,
+   "md5": "394f36b51b3e8b8221a0457428eadce3",
+   "sha256": "8b49515698555d592f1d429517a2082cf16ca4660fff2ae2f2481eedda4e98fc",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "黄帝内经素问校义-清-胡澍学",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问遗篇-宋-佚名.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问遗篇-宋-佚名.txt",
+   "name": "黄帝内经素问遗篇-宋-佚名.txt",
+   "size": 36481,
+   "md5": "10873225ebdd8a7e844318f9e1007a78",
+   "sha256": "929991eca1749a5e3ab3fbd10880cf5ca232a4d7564259ddde2d79df5fdad361",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "黄帝内经素问遗篇-宋-佚名",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问集注-清-张志聪.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝内经素问集注-清-张志聪.txt",
+   "name": "黄帝内经素问集注-清-张志聪.txt",
+   "size": 919101,
+   "md5": "3daa1b818031b06883f67188dde9a914",
+   "sha256": "ecd1aa692c0ecc18f9381fb428a54a689773ff7e901f841761c72fa197852345",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "黄帝内经素问集注-清-张志聪",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝素问直解-清-高士宗.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/素问/黄帝素问直解-清-高士宗.txt",
+   "name": "黄帝素问直解-清-高士宗.txt",
+   "size": 895599,
+   "md5": "0dc809813a8cf75e743f848b84daaa85",
+   "sha256": "fb28be35938db2bca53721f6e7a4ace2474b7ea07486de134191b5f5b415d60c",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "黄帝素问直解-清-高士宗",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/八十一难经-汉-扁鹊.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/八十一难经-汉-扁鹊.txt",
+   "name": "八十一难经-汉-扁鹊.txt",
+   "size": 34571,
+   "md5": "0096f1defcb09b4ec45fb2c6400c23af",
+   "sha256": "eee99cdb95241bb93ea95b36cfd880507d4d5a5a5d645a0f72435135543a138f",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "难经",
+    "edition": "八十一难经-汉-扁鹊",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/古本难经阐注-清-丁锦.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/古本难经阐注-清-丁锦.txt",
+   "name": "古本难经阐注-清-丁锦.txt",
+   "size": 91916,
+   "md5": "a55afb184a7567fc02e6f658467b25ef",
+   "sha256": "42db3ead4dfce05c2f08e99fef13694fe9029fabbccdeaec189077180f08a875",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "难经",
+    "edition": "古本难经阐注-清-丁锦",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经古义--.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经古义--.txt",
+   "name": "难经古义--.txt",
+   "size": 106319,
+   "md5": "cf2a6dd85d3e51cbfdad3bb512fda910",
+   "sha256": "68527ce43776633e63b6ea5ea2f728f4f358410467bbed008d03a15d76b6b77a",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "难经",
+    "edition": "难经古义--",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经本义-元-滑寿.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经本义-元-滑寿.txt",
+   "name": "难经本义-元-滑寿.txt",
+   "size": 36266,
+   "md5": "3216694821d25deba79e09099c53e0e8",
+   "sha256": "93a18ebecd869eeb9663925f8241ce75e77948c0b2a0074febc55ab04eede37c",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "难经",
+    "edition": "难经本义-元-滑寿",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经正义-清-叶霖.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经正义-清-叶霖.txt",
+   "name": "难经正义-清-叶霖.txt",
+   "size": 172583,
+   "md5": "dea30e22dfbecdc8a1df19756255dfdd",
+   "sha256": "40505a25755e72e94598bc6d6f0b4860d59ae418ac9a63eeeadfd92b44810e9e",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "难经",
+    "edition": "难经正义-清-叶霖",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经经释-清-徐灵胎.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经经释-清-徐灵胎.txt",
+   "name": "难经经释-清-徐灵胎.txt",
+   "size": 76509,
+   "md5": "e8bcdba4b22f096425f587c7e48cd123",
+   "sha256": "264eaea49d420dc4a8d8a8f1c608cb783b33e3fd2739b9ffb427d37113b2640c",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "难经",
+    "edition": "难经经释-清-徐灵胎",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经集注-明-王九思.txt",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/03_注本与节要/难经/难经集注-明-王九思.txt",
+   "name": "难经集注-明-王九思.txt",
+   "size": 156433,
+   "md5": "898e5742acc4e8d142224c261f1774e7",
+   "sha256": "944e397a69a016ab1f8d2fc1a3033b6b676cb1b6c911e79d44eed5dc7c8a2463",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "难经",
+    "edition": "难经集注-明-王九思",
+    "witness": "",
+    "evidence": "注本与节要；注本或节要（纯文本）"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/九常記.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/九常記.pdf",
+   "name": "九常記.pdf",
+   "size": 73192548,
+   "md5": "1c3ebde4e07c9ff90e80c6a09f4ea8b1",
+   "sha256": "6f51245e201253a40f5516894edbdf854a7345767f8f82071230661c6e12c9d3",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "玄隐遗密",
+    "edition": "玄隐遗密·九常记",
+    "witness": "",
+    "evidence": "民间托名本；民间托名本"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/九眞要.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/九眞要.pdf",
+   "name": "九眞要.pdf",
+   "size": 63775334,
+   "md5": "4d6d4e875e0286a82f1fb2d9991e6936",
+   "sha256": "ac967069998135b3d8916361697cb8c7d1efd5a499b2ca8f93880e9e4cfc0c31",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "玄隐遗密",
+    "edition": "玄隐遗密·九真要",
+    "witness": "",
+    "evidence": "民间托名本；民间托名本"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/阴阳大论（三申） 甲甲 阴阳兆.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/阴阳大论（三申） 甲甲 阴阳兆.pdf",
+   "name": "阴阳大论（三申） 甲甲 阴阳兆.pdf",
+   "size": 374973,
+   "md5": "6c701b7a370797b4fd580de419a6240a",
+   "sha256": "43ea24fbd25331bbc3075d3a6183486739b1b02cd8e7650d7d6f28b31c4a3b0b",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "玄隐遗密",
+    "edition": "玄隐遗密系统·阴阳大论",
+    "witness": "",
+    "evidence": "民间托名本；民间托名本；非历史版本"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/陰陽大論 龜書.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/陰陽大論 龜書.pdf",
+   "name": "陰陽大論 龜書.pdf",
+   "size": 48477473,
+   "md5": "3882c9343d5411f6a17f46ee00552da9",
+   "sha256": "c7abefd83024208c33a76b5796e0d69564af81586406b679d14067f84eb4dfe8",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "玄隐遗密",
+    "edition": "玄隐遗密·阴阳大论 龟书",
+    "witness": "",
+    "evidence": "民间托名本；民间托名本"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/黃帝內經 上.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/黃帝內經 上.pdf",
+   "name": "黃帝內經 上.pdf",
+   "size": 82841451,
+   "md5": "fe49c420823555b866e3eb30d8bc0324",
+   "sha256": "8eeefb36d63af4a39a1030a5bb2374479533546d51136073892d7752b6998944",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "玄隐遗密",
+    "edition": "玄隐遗密·黄帝内经 上",
+    "witness": "",
+    "evidence": "民间托名本；民间托名本"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/黃帝內經 下.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/04_民间托名本/黃帝內經 下.pdf",
+   "name": "黃帝內經 下.pdf",
+   "size": 69232585,
+   "md5": "8b731a02b55f77e4a1a2838a011e4aa2",
+   "sha256": "6df757868cf8a7f6267a0f94f3e7a62d25e85e1843a1440c11796c561b67ebdb",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "玄隐遗密",
+    "edition": "玄隐遗密·黄帝内经 下",
+    "witness": "",
+    "evidence": "民间托名本；民间托名本"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/05_其他/2倪海厦粉丝网《黄帝内经》.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/05_其他/2倪海厦粉丝网《黄帝内经》.pdf",
+   "name": "2倪海厦粉丝网《黄帝内经》.pdf",
+   "size": 16333751,
+   "md5": "0236792beb095fb5268d780a1246b05a",
+   "sha256": "70ae98991829ebeffdd5ceee693ac9c256d64a4bd978f33d97629305bdd8722b",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "—",
+    "edition": "网络整理讲稿",
+    "witness": "",
+    "evidence": "非版本；非版本；无版本学价值"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/05_其他/《黄帝内经》与《易经》里的养生之道.epub",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/05_其他/《黄帝内经》与《易经》里的养生之道.epub",
+   "name": "《黄帝内经》与《易经》里的养生之道.epub",
+   "size": 89796,
+   "md5": "dc5f54b66ee567eb5a37fa1499cb18f3",
+   "sha256": "b081f57f250a1c1912118426a5c10db4c0a7e134ae4d07bca97905a02d89aa93",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "—",
+    "edition": "养生科普",
+    "witness": "",
+    "evidence": "非版本；非版本"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/05_其他/《黄帝内经》与《易经》里的养生之道.mobi",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/05_其他/《黄帝内经》与《易经》里的养生之道.mobi",
+   "name": "《黄帝内经》与《易经》里的养生之道.mobi",
+   "size": 391859,
+   "md5": "411fe890212a9b39c21803f7df4c237f",
+   "sha256": "67ac73133fb92baede1fb99e47eed12922f8f0897433d5cae7fe08270720207a",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "—",
+    "edition": "养生科普",
+    "witness": "",
+    "evidence": "非版本；非版本"
+   }
+  }
+ ],
+ "processing_records": [],
+ "relations": [],
+ "revisions": []
+}

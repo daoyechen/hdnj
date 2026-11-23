@@ -1,0 +1,8 @@
+{
+ "paragraphs": 1817,
+ "volume_marks": 180,
+ "title_lines": 173,
+ "total_body_chars": 416862,
+ "volume_suspect": 0,
+ "rule": "R1 卷标记 / R2 篇题≤8字无标点 / R3 首尾序跋排除 / R4 照录不改"
+}

@@ -1,0 +1,19 @@
+﻿witness_id,work,units_total,units_present,units_absent,coverage_rate,note
+SS-BAIWEN-SJM,素问,81,79,0,0.9753,appended 2；present 79
+SS-GUCONGDE-FAC,素问,81,79,2,0.9753,absent 2；present 79
+SS-GUCONGDE-HARVARD-FAC,素问,81,,,,无 chapter_map（文件事实登记行），覆盖率不适用，留空
+SS-GUCONGDE-NPM-FAC,素问,81,,,,无 chapter_map（文件事实登记行），覆盖率不适用，留空
+SS-GUCONGDE-YANG-FAC,素问,81,,,,无 chapter_map（文件事实登记行），覆盖率不适用，留空
+SS-LINYI-SJM,素问,81,79,0,0.9753,appended 2；present 79
+SS-SUNZHAO-FAC,素问,81,79,2,0.9753,absent 2；present 79
+SS-XIONGZONGLI-FAC,素问,81,79,0,0.9753,appended 2；present 79
+SS-XIONGZONGLI-SHUGE,素问,81,79,2,0.9753,absent 2；present 79
+SS-YINGSONG-SHUGE-FAC,素问,81,,,,无 chapter_map（文件事实登记行），覆盖率不适用，留空
+SS-YIPIAN-SJM,素问,81,2,79,0.0247,absent 79；present 2
+LS-SHUGE-12J,灵枢,81,81,0,1.0000,present 81
+LS-SHUGE-24J,灵枢,81,81,0,1.0000,present 81
+LS-SJM-WEB,灵枢,81,81,0,1.0000,present 81
+TS-KYOTO-YC,太素,180,164,14,0.9111,absent 14；present 164
+TS-NINNAJI-GB,太素,180,,,,无 chapter_map（文件事实登记行），覆盖率不适用，留空
+TS-SJM-TEXT,太素,180,174,0,0.9667,appended 2；fragment 4；present 174
+TS-TAKEDA-DJ,太素,180,9,0,0.0500,present 9

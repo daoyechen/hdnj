@@ -1,0 +1,43 @@
+{
+ "verdict": "PASS",
+ "gates": [
+  {
+   "gate": "G1 篇题数与偏移单调",
+   "pass": true,
+   "detail": "units=173, seq_monotonic=True"
+  },
+  {
+   "gate": "G2 对齐率 ≥0.95",
+   "pass": true,
+   "detail": "0.9942 (172/173)"
+  },
+  {
+   "gate": "G3 未决率 ≤0.10",
+   "pass": true,
+   "detail": "0.0058 (1)"
+  },
+  {
+   "gate": "G4 passage_id 唯一",
+   "pass": true,
+   "detail": "rows=1461 unique=1461"
+  },
+  {
+   "gate": "G5 经文层零括号",
+   "pass": true,
+   "detail": "bad=0 []"
+  },
+  {
+   "gate": "G6 未闭合单元 ≤0.05",
+   "pass": true,
+   "detail": "2/172"
+  },
+  {
+   "gate": "G7 字数守恒",
+   "pass": true,
+   "detail": "raw=415171 经=110129 注=295990 括号=9052"
+  }
+ ],
+ "source_chars": 417397,
+ "passage_rows": 1461,
+ "chapters": 172
+}

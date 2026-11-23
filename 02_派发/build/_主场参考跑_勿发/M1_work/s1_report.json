@@ -1,0 +1,19 @@
+{
+ "source": "TS_全文_GB18030.txt",
+ "encoding_detected": "gb18030",
+ "total_chars": 417397,
+ "paragraphs": 1817,
+ "trad_form_hits": 14,
+ "simp_form_hits": 64110,
+ "trad_ratio": 0.0002,
+ "script_profile": "simp_dominant",
+ "top_trad_chars": [
+  {
+   "char": "澹",
+   "count": 14
+  }
+ ],
+ "punct_chars_removed": 85592,
+ "text_layer_chars": 331805,
+ "rule": "只统计繁简形确有差异的字对；两边同形字不收。繁简只统计不转换。"
+}

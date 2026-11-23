@@ -1,0 +1,62 @@
+{
+  "package": "差异图谱_v1",
+  "built": "2026-11-07",
+  "sources": [
+    "MUSE_P7_struct_diff_r1_LIGHT_RETURN.zip",
+    "MUSE_P8_citation_lost_r1_LIGHT_RETURN.zip",
+    "MUSE_P9_taisu_parallel_r1_LIGHT_RETURN.zip"
+  ],
+  "note": "三包直出合成，未做人工裁断；判定词一律不出现（引用原文除外）",
+  "counts": {
+    "structure_rows": 1177,
+    "title_real_variants": 24,
+    "title_missing_only": 69,
+    "citation_total": 1539,
+    "citation_diff": 278,
+    "taisu_parallel": 123,
+    "taisu_candidates": 148,
+    "open_questions": 165
+  },
+  "files": [
+    {
+      "path": "00_总览.md",
+      "bytes": 5034,
+      "sha256": "d27811f9a5168c4001f7cca9eab697acfe8c0687edb59fc780ad9bbbab70fe1e"
+    },
+    {
+      "path": "01_卷制对照.csv",
+      "bytes": 27437,
+      "sha256": "64634552439ca4fb50f737355f515ac1bddb0d2e40585385e8923d2cca5c5b75"
+    },
+    {
+      "path": "02_篇题异写.csv",
+      "bytes": 9443,
+      "sha256": "4e1a6fe95ff777440863bfc94a9e1f3ac285195f93269b144cc93139299f91d8"
+    },
+    {
+      "path": "03_佚本异文.csv",
+      "bytes": 48731,
+      "sha256": "178ede47909d049ab233bc6649b8bbd15548e7615881f7592a800b49aef3104a"
+    },
+    {
+      "path": "04_太素同文对照.csv",
+      "bytes": 16058,
+      "sha256": "aee714d3c5941d353a93fd4af38fe9573575ed7c896fcfda04478b0c793b17cf"
+    },
+    {
+      "path": "05_待问清单.csv",
+      "bytes": 44792,
+      "sha256": "9859bdbef98cef08486f0dcf29f274923233476997f9f2e5278b9d6481e18386"
+    },
+    {
+      "path": "06_见证清单.csv",
+      "bytes": 613,
+      "sha256": "aa4ea6665c75b683595c00c3218af412b56c8541ab536a5ee63d019d64756303"
+    },
+    {
+      "path": "对照查阅.html",
+      "bytes": 215402,
+      "sha256": "6ac9501f1429cc78e20c18365a2373ad662a9ad70f3ae63438820437890a6c62"
+    }
+  ]
+}

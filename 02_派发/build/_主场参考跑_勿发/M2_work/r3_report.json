@@ -1,0 +1,15 @@
+{
+ "chapters": {
+  "素问": 81,
+  "灵枢": 81,
+  "太素": 180
+ },
+ "chapters_with_trad_form": {
+  "灵枢": 50,
+  "太素": 135
+ },
+ "form_mixed": true,
+ "known_errors": 1,
+ "pk_collisions": 0,
+ "decision_needed": "title_norm 统一到简体还是繁体，须书面裁定后再合并；本脚本不转"
+}

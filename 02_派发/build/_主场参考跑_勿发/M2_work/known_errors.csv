@@ -1,0 +1,2 @@
+﻿id,field,current,expected,basis,action
+LS-001,chapter.title_norm,九锗十二原,九針十二原,L1/L2 目录及 L1 卷一首叶作「九針十二原」；「锗」为「鍼/針」转录误,改 title_norm 为 九針十二原，原值入 note，不静默覆盖

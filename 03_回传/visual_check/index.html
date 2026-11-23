@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>P03 版系裁定 · 十项人工目视对照</title>
+<style>
+:root{
+  --bg:#f6f6f4; --card:#fff; --ink:#1c1c1a; --muted:#6b6b66;
+  --line:#e2e0db; --accent:#8a5a2b; --chip:#f0ece4;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",sans-serif;}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 22px 120px}
+h1{font-size:22px;margin:0 0 6px;letter-spacing:.02em}
+.sub{color:var(--muted);margin:0 0 20px;font-size:13.5px}
+.how{background:var(--chip);border:1px solid var(--line);border-radius:10px;
+  padding:14px 16px;margin:0 0 24px;font-size:13.5px}
+.how b{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px 20px 16px;margin:0 0 18px}
+.card header{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.vid{font:600 13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;
+  background:var(--accent);padding:5px 9px;border-radius:6px}
+.grp{font:12px/1 ui-monospace,monospace;color:var(--muted);border:1px solid var(--line);
+  padding:4px 7px;border-radius:5px}
+.card h2{font-size:16px;margin:0;font-weight:600}
+.why,.look{margin:0 0 6px;font-size:13.5px;color:#333}
+.why b,.look b{color:var(--accent);font-weight:600}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 4px}
+.pair .empty{grid-column:1/-1}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}
+.empty{border:1px dashed var(--line);border-radius:8px;color:var(--muted);
+  font-size:13px;padding:26px;text-align:center}
+.thumbs{margin:12px 0 4px;padding:12px;background:#faf9f6;border-radius:8px;border:1px solid var(--line)}
+.thumbs-label{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.thumbs a{display:inline-block;margin:0 8px 6px 0;text-decoration:none;color:var(--muted);font-size:12px;text-align:center}
+.thumbs img{width:104px;height:auto;border:1px solid var(--line);border-radius:5px;display:block;margin-bottom:3px}
+.verdict{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px;
+  padding-top:12px;border-top:1px dashed var(--line)}
+.verdict label{display:flex;align-items:center;gap:5px;font-size:14px;cursor:pointer;
+  padding:5px 11px;border:1px solid var(--line);border-radius:7px;background:#fff}
+.verdict label:has(input:checked){border-color:var(--accent);background:var(--chip);font-weight:600}
+.note{flex:1;min-width:200px;padding:7px 10px;border:1px solid var(--line);border-radius:7px;
+  font:13px/1.4 inherit;background:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);
+  padding:12px 22px;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+.bar .count{font-size:13.5px;color:var(--muted)}
+button{font:600 13.5px/1 inherit;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);
+  background:var(--accent);color:#fff;cursor:pointer}
+button.ghost{background:#fff;color:var(--accent)}
+button:hover{opacity:.9}
+textarea{position:fixed;left:-9999px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>P03 版系裁定 · 十项人工目视对照</h1>
+  <p class="sub">对应 <code>MUSE_P2_P03_edition_r2_LIGHT_RETURN.zip</code> 的 <code>visual_checklist.md</code>（V01–V10，另加 V11 补项）。图可点击放大。</p>
+
+  <div class="how">
+    <b>怎么用：</b>每项只看一件事，看完点「同 / 异 / 看不清」，需要说明就写备注。<br>
+    <b>判不了就判「看不清」</b>——这比猜一个更有价值，裁定卡会据此降置信度。<br>
+    全部勾完点右下「导出结果」，把复制到的文本贴回对话即可。
+  </div>
+
+
+  <section class="card" id="V01">
+    <header>
+      <span class="vid">V01</span>
+      <span class="grp">G1</span>
+      <h2>S3 与 W6 同字字形</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>两件卷一首叶题柱「補／註／釋」等同字，字形是否同出一版（同版片则刀法一致）</p>
+    <p class="look"><b>怎么看：</b>看题柱「補註釋文」四字与正文首行大字：笔画起收、横画粗细、竖画是否同一种刀法。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/s3_v1_start.jpg" target="_blank"><img src="img/s3_v1_start.jpg" alt="S3 卷一首叶（PDF p.5）"></a><figcaption>S3 卷一首叶（PDF p.5）</figcaption></figure>
+      <figure class="right"><a href="img/w6_v1_start.jpg" target="_blank"><img src="img/w6_v1_start.jpg" alt="W6 卷一首叶（PDF p.10）"></a><figcaption>W6 卷一首叶（PDF p.10）</figcaption></figure>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V01" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V01" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V01" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V01__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V02">
+    <header>
+      <span class="vid">V02</span>
+      <span class="grp">G1</span>
+      <h2>S3 卷十一校刊衔首二字</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>题下第二行首二字被藏印压住，MUSE 读作「麓峰」，需确认</p>
+    <p class="look"><b>怎么看：</b>找题衔第二行开头，藏印压住处。能认出的字写下来；实在认不出就判「看不清」。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/s3_v11_start.jpg" target="_blank"><img src="img/s3_v11_start.jpg" alt="S3 卷十一首叶（PDF p.285）"></a><figcaption>S3 卷十一首叶（PDF p.285）</figcaption></figure>
+      <div class="right empty">（本项无对照图）</div>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V02" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V02" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V02" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V02__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V03">
+    <header>
+      <span class="vid">V03</span>
+      <span class="grp">G1</span>
+      <h2>行款字数复核</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>MUSE 数得 S3 整行 23–24 字、W6 整行 24–25 字，容差 ±1；差出 2 字以上则裁定卡行款行须改</p>
+    <p class="look"><b>怎么看：</b>各挑一整行满行的大字，从第一个字点到最后一个字。两件各数一行即可。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/s3_p313_yipian.jpg" target="_blank"><img src="img/s3_p313_yipian.jpg" alt="S3 p.313（卷十一 72/73 处）"></a><figcaption>S3 p.313（卷十一 72/73 处）</figcaption></figure>
+      <figure class="right"><a href="img/w6_v1_start.jpg" target="_blank"><img src="img/w6_v1_start.jpg" alt="W6 卷一首叶"></a><figcaption>W6 卷一首叶</figcaption></figure>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V03" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V03" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V03" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V03__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V04">
+    <header>
+      <span class="vid">V04</span>
+      <span class="grp">G1</span>
+      <h2>W6 版心 / 刻工</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>W6 折口可见鱼尾形黑记与叶码，字看不清；需确认有无刻工名</p>
+    <p class="look"><b>怎么看：</b>看折口中缝：鱼尾形状、版心题字（书名/卷次/叶码）、版心下端有无小字（刻工名）。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/w6_p100.jpg" target="_blank"><img src="img/w6_p100.jpg" alt="W6 正文叶（PDF p.100）"></a><figcaption>W6 正文叶（PDF p.100）</figcaption></figure>
+      <div class="right empty">（本项无对照图）</div>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V04" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V04" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V04" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V04__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V05">
+    <header>
+      <span class="vid">V05</span>
+      <span class="grp">G1</span>
+      <h2>S3 卷九题柱残字</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>卷九首叶题柱上部磨损，MUSE 据残形与通例定为「補註釋文…」，需确认</p>
+    <p class="look"><b>怎么看：</b>看题柱最上端：是否有「新刊」二字的残迹，还是直接起「補註釋文」。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/s3_v9_start.jpg" target="_blank"><img src="img/s3_v9_start.jpg" alt="S3 卷九首叶（PDF p.209）"></a><figcaption>S3 卷九首叶（PDF p.209）</figcaption></figure>
+      <div class="right empty">（本项无对照图）</div>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V05" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V05" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V05" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V05__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V06">
+    <header>
+      <span class="vid">V06</span>
+      <span class="grp">G1/G4</span>
+      <h2>S3 亡佚小注转录</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>篇 72/73 题下新校正小注，MUSE 只确认性质未逐字转录</p>
+    <p class="look"><b>怎么看：</b>把「刺法論篇第七十二」「本病論篇第七十三」下的双行小注读一遍，能读多少写多少。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/s3_p313_yipian.jpg" target="_blank"><img src="img/s3_p313_yipian.jpg" alt="S3 p.313"></a><figcaption>S3 p.313</figcaption></figure>
+      <div class="right empty">（本项无对照图）</div>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V06" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V06" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V06" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V06__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V07">
+    <header>
+      <span class="vid">V07</span>
+      <span class="grp">G4</span>
+      <h2>W5 与 S3 的 72/73 注文措辞</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>两件同为注亡式，注文是否同文（同文=同系统；异文=各自整理）</p>
+    <p class="look"><b>怎么看：</b>对读两处小注开头几个字，是否同一段文字。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/w5_p317_v21.jpg" target="_blank"><img src="img/w5_p317_v21.jpg" alt="W5 卷二十一首叶（顾系）"></a><figcaption>W5 卷二十一首叶（顾系）</figcaption></figure>
+      <figure class="right"><a href="img/s3_p313_yipian.jpg" target="_blank"><img src="img/s3_p313_yipian.jpg" alt="S3 p.313（熊宗立系）"></a><figcaption>S3 p.313（熊宗立系）</figcaption></figure>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V07" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V07" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V07" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V07__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V08">
+    <header>
+      <span class="vid">V08</span>
+      <span class="grp">G2</span>
+      <h2>灵枢 L1 / L2 行款与字形</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>MUSE 数得 L1 半叶 10 行 20 字、L2 半叶 11 行 21 字，这是排除同版片的关键判据</p>
+    <p class="look"><b>怎么看：</b>各数半叶行数与一行字数。行数不同即非同一副版片。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/l1_p100.jpg" target="_blank"><img src="img/l1_p100.jpg" alt="L1 二十四卷本 PDF p.100"></a><figcaption>L1 二十四卷本 PDF p.100</figcaption></figure>
+      <figure class="right"><a href="img/l2_p100.jpg" target="_blank"><img src="img/l2_p100.jpg" alt="L2 十二卷本 PDF p.100"></a><figcaption>L2 十二卷本 PDF p.100</figcaption></figure>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V08" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V08" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V08" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V08__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V09">
+    <header>
+      <span class="vid">V09</span>
+      <span class="grp">G3</span>
+      <h2>京大影抄抄写特征</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>MUSE 见每面 6–8 行、大字正文夹小字注、朱点，称与「古影抄本」著录相符</p>
+    <p class="look"><b>怎么看：</b>确认行数、有无界行、注文是否小字双行、朱点是否为后加。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/kyoto_canvas11.jpg" target="_blank"><img src="img/kyoto_canvas11.jpg" alt="京大 RMDA rb00013384 canvas 11"></a><figcaption>京大 RMDA rb00013384 canvas 11</figcaption></figure>
+      <div class="right empty">（本项无对照图）</div>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V09" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V09" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V09" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V09__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V10">
+    <header>
+      <span class="vid">V10</span>
+      <span class="grp">G1</span>
+      <h2>S3 卷题两式（有无「新刊」）</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>卷一至四、十至十二作「新刊補註釋文…」，卷五至九作「補註釋文…」，成因未判；两批版片？</p>
+    <p class="look"><b>怎么看：</b>看题柱第一个字：卷五至卷九是否确实都没有「新刊」二字；再比这几卷的字体刀法有无突变。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/s3_v1_start.jpg" target="_blank"><img src="img/s3_v1_start.jpg" alt="卷一（有「新刊」）"></a><figcaption>卷一（有「新刊」）</figcaption></figure>
+      <figure class="right"><a href="img/s3_v9_start.jpg" target="_blank"><img src="img/s3_v9_start.jpg" alt="卷九（无「新刊」）"></a><figcaption>卷九（无「新刊」）</figcaption></figure>
+    </div>
+    <div class="thumbs"><div class="thumbs-label">同类补充页（点击放大）</div><a href="img/p115.jpg" target="_blank"><img src="img/p115.jpg" title="卷五"><span>卷五</span></a><a href="img/p136.jpg" target="_blank"><img src="img/p136.jpg" title="卷六"><span>卷六</span></a><a href="img/p159.jpg" target="_blank"><img src="img/p159.jpg" title="卷七"><span>卷七</span></a><a href="img/p182.jpg" target="_blank"><img src="img/p182.jpg" title="卷八"><span>卷八</span></a><a href="img/p209.jpg" target="_blank"><img src="img/p209.jpg" title="卷九"><span>卷九</span></a><a href="img/s3_v12_start.jpg" target="_blank"><img src="img/s3_v12_start.jpg" title="卷十二"><span>卷十二</span></a></div>
+    <div class="verdict">
+      <label><input type="radio" name="V10" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V10" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V10" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V10__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+  <section class="card" id="V11">
+    <header>
+      <span class="vid">V11</span>
+      <span class="grp">G4</span>
+      <h2>W6 遗篇首叶与 W5 卷二十一</h2>
+    </header>
+    <p class="why"><b>要比什么：</b>W6 遗篇为附刻全文、顾系为注亡，版片层是否也异（MUSE 已判编次层，此处补版片层）</p>
+    <p class="look"><b>怎么看：</b>比两叶的版框高度、行款、字体刀法是否同一系统。</p>
+    <div class="pair">
+      <figure class="left"><a href="img/w6_yipian_start.jpg" target="_blank"><img src="img/w6_yipian_start.jpg" alt="W6 遗篇首叶（PDF p.320）"></a><figcaption>W6 遗篇首叶（PDF p.320）</figcaption></figure>
+      <figure class="right"><a href="img/w5_p317_v21.jpg" target="_blank"><img src="img/w5_p317_v21.jpg" alt="W5 卷二十一首叶"></a><figcaption>W5 卷二十一首叶</figcaption></figure>
+    </div>
+    
+    <div class="verdict">
+      <label><input type="radio" name="V11" value="同"> <span>同</span></label>
+      <label><input type="radio" name="V11" value="异"> <span>异</span></label>
+      <label><input type="radio" name="V11" value="看不清"> <span>看不清</span></label>
+      <input class="note" type="text" name="V11__note" placeholder="备注（可留空）">
+    </div>
+  </section>
+</div>
+
+<div class="bar">
+  <span class="count" id="count">已判 0 / 11</span>
+  <button onclick="exportResult()">导出结果</button>
+  <button class="ghost" onclick="clearAll()">清空</button>
+</div>
+<textarea id="buf"></textarea>
+
+<script>
+const IDS = ["V01", "V02", "V03", "V04", "V05", "V06", "V07", "V08", "V09", "V10", "V11"];
+function refresh(){
+  let n = 0;
+  IDS.forEach(id => { if (document.querySelector(`input[name="${id}"]:checked`)) n++; });
+  document.getElementById('count').textContent = `已判 ${n} / ${IDS.length}`;
+}
+document.addEventListener('change', refresh);
+refresh();
+
+function exportResult(){
+  const lines = ['id,verdict,note'];
+  IDS.forEach(id => {
+    const v = document.querySelector(`input[name="${id}"]:checked`);
+    const note = document.querySelector(`input[name="${id}__note"]`).value.trim().replace(/,/g,'，');
+    lines.push(`${id},${v ? v.value : '未判'},${note}`);
+  });
+  const txt = lines.join('\n');
+  const ta = document.getElementById('buf');
+  ta.value = txt; ta.select();
+  navigator.clipboard.writeText(txt).then(
+    () => alert('已复制到剪贴板：\n\n' + txt),
+    () => alert('复制失败，请手动从控制台取：\n\n' + txt)
+  );
+}
+function clearAll(){
+  if(!confirm('清空所有判断？')) return;
+  document.querySelectorAll('input[type=radio]').forEach(r => r.checked = false);
+  document.querySelectorAll('input.note').forEach(i => i.value = '');
+  refresh();
+}
+</script>
+</body>
+</html>
