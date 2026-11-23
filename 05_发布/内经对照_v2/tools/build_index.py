@@ -17,9 +17,9 @@ index.html 是静态模板，本工具只产数据，不改模板。
     python3 tools/build_index.py --force    强制重编
 
 设计约束（与项目规程一致）：
-  · 素问：直接取 05_数据/viewer/suwen_src.json（由旧单文件版 DATA 抽出的对齐结果），
+  · 素问：直接取 04_数据/viewer/suwen_src.json（由旧单文件版 DATA 抽出的对齐结果），
           不重新对齐——那套对齐已通过 1275 条渲染零误差复核。
-  · 灵枢：从 05_数据/待验_20261114/B_文本源可直接转录/B2_灵枢_白文81篇.txt 切分。
+  · 灵枢：从 03_任务流/30_待验/20261114_收件/B_文本源可直接转录/B2_灵枢_白文81篇.txt 切分。
           包内第 0–99 行为目录，第 100 行起为正文，篇题独占一行。**只此一版正文**，
           故该区不设多版对照，只给单版阅读 + 篇级见证矩阵。
   · 太素：从 B1_太素_杨上善注_萧延平校_全文.txt 切分并做经注分离（全角括号内为注，
@@ -38,9 +38,9 @@ import sys
 
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(B))          # 项目根
-DB = os.path.join(ROOT, "05_数据", "db")
-VIEWER = os.path.join(ROOT, "05_数据", "viewer")
-DAIYAN = os.path.join(ROOT, "07_待验", "20261114_收件", "B_文本源可直接转录")
+DB = os.path.join(ROOT, "04_数据", "db")
+VIEWER = os.path.join(ROOT, "04_数据", "viewer")
+DAIYAN = os.path.join(ROOT, "03_任务流", "30_待验", "20261114_收件", "B_文本源可直接转录")
 DATA = os.path.join(B, "data")
 MANIFEST = os.path.join(DATA, "manifest.json")
 BUILDER_VERSION = "1.0"
@@ -294,7 +294,7 @@ def build_taisu():
         if note:
             notes[str(n)] = {"杨上善注 · 萧延平按": note}
     tp = []
-    pp = os.path.join(ROOT, "05_数据", "raw_tables", "P9_parallel_passages.csv")
+    pp = os.path.join(ROOT, "04_数据", "raw_tables", "P9_parallel_passages.csv")
     if os.path.exists(pp):
         for r in csv.DictReader(io.open(pp, encoding="utf-8-sig")):
             tp.append(r)

@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>《黄帝内经》三书对照</title>
+<style>
+:root{
+  --paper:#f6f2ea; --panel:#fffdf8; --ink:#262219; --ink2:#5d564a; --ink3:#8d8577;
+  --line:#ddd5c6; --line2:#c9bfa9; --zhu:#9c3524; --qing:#2c5a5f; --gold:#b07d1f;
+  --mark:#fbe6bf; --hl:#fff4d6; --ok:#3f6b3f; --warn:#a2621b;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC",serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased}
+button,input,select{font-family:var(--sans);font-size:13px;color:var(--ink)}
+::-webkit-scrollbar{width:9px;height:9px}
+::-webkit-scrollbar-thumb{background:#cdc4b2;border-radius:5px}
+::-webkit-scrollbar-track{background:transparent}
+
+header{position:sticky;top:0;z-index:40;background:linear-gradient(180deg,#fffdf8 0%,#f9f5ec 100%);
+  border-bottom:1.5px solid var(--line2);box-shadow:0 1px 6px rgba(0,0,0,.05)}
+.hd{display:flex;align-items:center;gap:14px;padding:11px 20px}
+.zsw{display:flex;border:1px solid var(--line2);border-radius:7px;overflow:hidden;background:#fff;flex:none}
+.zsw button{border:none;background:none;padding:6px 13px;cursor:pointer;font-family:var(--sans);
+  font-size:12.5px;color:var(--ink2);white-space:nowrap}
+.zsw button+button{border-left:1px solid var(--line)}
+.zsw button.on{background:var(--zhu);color:#fff;font-weight:600}
+.zsw button:not(.on):hover{background:#f6f1e6;color:var(--ink)}
+.title{font-size:19px;font-weight:700;letter-spacing:1px;white-space:nowrap}
+.title small{font-family:var(--sans);font-size:11px;font-weight:400;color:var(--ink3);letter-spacing:0;margin-left:8px}
+.search{flex:1;max-width:400px;position:relative}
+.search input{width:100%;padding:7px 30px 7px 32px;border:1px solid var(--line2);border-radius:6px;
+  background:#fff;outline:none}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,125,31,.12)}
+.search .ic{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--ink3);font-size:13px}
+.search .clr{position:absolute;right:8px;top:50%;transform:translateY(-50%);cursor:pointer;color:var(--ink3);
+  border:none;background:none;font-size:14px;display:none}
+.tabs{display:flex;gap:2px;padding:0 20px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{border:none;background:none;padding:8px 15px;cursor:pointer;color:var(--ink2);
+  border-bottom:2.5px solid transparent;font-size:14px;font-family:var(--serif);white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab.on{color:var(--zhu);border-bottom-color:var(--zhu);font-weight:700}
+.tab .cnt{font-family:var(--sans);font-size:10px;color:var(--ink3);margin-left:4px}
+.stat{display:flex;padding:9px 20px;border-top:1px solid var(--line);font-family:var(--sans);
+  font-size:11.5px;color:var(--ink2);overflow-x:auto;white-space:nowrap}
+.stat b{color:var(--ink);font-weight:600}
+.stat .u{margin-right:16px;cursor:pointer;padding:2px 6px;border-radius:4px;border:1px solid transparent}
+.stat .u:hover{background:#efe8da;border-color:var(--line2)}
+.stat .u.on{background:var(--hl);border-color:var(--gold);color:var(--zhu)}
+
+.wrap{display:flex;height:calc(100vh - 118px);align-items:stretch}
+aside{width:290px;flex:none;border-right:1px solid var(--line2);overflow-y:auto;background:var(--panel)}
+aside .grp{border-bottom:1px solid var(--line)}
+aside .gh{padding:8px 13px;font-size:12.5px;font-weight:700;color:var(--zhu);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;background:#f1ead9;position:sticky;top:0;z-index:2}
+aside .gh:hover{background:#ebe1cc}
+aside .gh .c{font-family:var(--sans);font-size:10px;color:var(--ink3);font-weight:400}
+.it{padding:5px 13px 5px 15px;cursor:pointer;font-size:13px;border-left:3px solid transparent;
+  display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+.it:hover{background:#f3eee2}
+.it.on{background:var(--hl);border-left-color:var(--zhu);font-weight:700}
+.it .n{font-family:var(--sans);font-size:11px;color:var(--ink3);min-width:28px;flex:none}
+.it .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;font-weight:400}
+.it.on .t{font-weight:700}
+.dot{width:6px;height:6px;border-radius:50%;background:#cfc6b4;flex:none}
+.dot.d{background:var(--gold)}
+
+main{flex:1;overflow-y:auto;padding:0 0 60px}
+.view{display:none}
+.view.on{display:block}
+.bar{position:sticky;top:0;z-index:30;background:rgba(246,242,234,.94);backdrop-filter:blur(6px);
+  padding:9px 22px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:center;
+  font-family:var(--sans);font-size:12px;color:var(--ink2);flex-wrap:wrap}
+.bar select,.bar button{border:1px solid var(--line2);background:#fff;padding:4px 9px;border-radius:5px;cursor:pointer}
+.bar button:hover,.bar select:hover{border-color:var(--gold)}
+.bar .sp{flex:1}
+.bar .cb{display:flex;align-items:center;gap:4px;cursor:pointer;user-select:none}
+.tscroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.wrap2{padding:16px 22px}
+
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-bottom:14px;
+  overflow:hidden;max-width:100%}
+.card .ch{padding:8px 15px;background:#f1ead9;border-bottom:1px solid var(--line);display:flex;
+  align-items:center;gap:10px;font-size:13px}
+.card .ch .vn{font-weight:700;font-size:14.5px;letter-spacing:.5px}
+.card .ch .tag{font-family:var(--sans);font-size:10.5px;padding:1.5px 7px;border-radius:9px;
+  border:1px solid;white-space:nowrap}
+.t-hi{color:var(--ok);border-color:#b6cfb6;background:#eff6ef}
+.t-mid{color:var(--warn);border-color:#dcc79a;background:#fbf3e0}
+.t-low{color:#7d7666;border-color:var(--line2);background:#f3efe5}
+.t-none{color:var(--ink3);border-color:var(--line2);background:#f3efe5}
+.t-note{color:var(--gold);border-color:#dcc79a;background:#fbf3e0}
+.card .cb2{padding:12px 16px;font-size:15px;line-height:1.95;white-space:pre-wrap;
+  word-break:break-word;overflow-wrap:anywhere;max-width:100%}
+.base{border-color:#d9c9a8}
+.base .ch{background:#f3e6d2}
+.base .ch .vn{color:var(--zhu)}
+.base .cb2{background:#fdfaf3}
+mark{background:var(--mark);color:#6b3d05;padding:.5px 1px;border-radius:2px;
+  box-shadow:0 1px 0 #d9a441 inset;font-weight:600}
+.pg{font-family:var(--sans);font-size:10.5px;color:var(--ink3)}
+.evid{font-family:var(--sans);font-size:12px;color:var(--ink2);background:#f5f1e7;
+  padding:7px 11px;border-left:3px solid var(--line2);margin-top:8px;line-height:1.7}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top;min-width:76px}
+th{white-space:nowrap;background:#f1ead9;font-family:var(--sans);font-size:11.5px;color:var(--ink2);
+  position:sticky;top:0}
+tr:nth-child(even) td{background:#fcfaf4}
+td.has{color:var(--ink)}td.no{color:#c4bcaa;text-align:center}
+td:first-child{min-width:150px}
+.zc{font-size:11.5px;color:var(--ink2);font-family:var(--sans)}
+.hint{font-family:var(--sans);font-size:12px;color:var(--ink3);padding:14px 22px}
+.kv{font-family:var(--sans);font-size:12px;color:var(--ink2)}
+.kv b{color:var(--ink)}
+.empty{padding:40px;text-align:center;color:var(--ink3);font-family:var(--sans);font-size:13px}
+.caveat{background:#fdf6e6;border:1px solid #e3cf9e;border-left:4px solid var(--gold);
+  padding:11px 14px;border-radius:6px;font-family:var(--sans);font-size:12.5px;
+  color:#6b5216;line-height:1.7;margin-bottom:14px}
+.integrity{position:fixed;left:50%;top:64px;transform:translate(-50%,0);z-index:98;
+  padding:8px 16px;font-size:13px;line-height:1.5;border-radius:8px;
+  max-width:calc(100vw - 24px);background:#eef7ee;color:#1f5c2a;border:1px solid #9fd0aa;
+  font-weight:600;font-family:var(--sans);box-shadow:0 3px 14px rgba(0,0,0,.14);
+  pointer-events:none;opacity:1;transition:opacity .45s ease,transform .45s ease}
+.integrity.hide{opacity:0;transform:translate(-50%,-14px)}
+.integrity.bad{background:#fdeaea;color:#8a1f1f;border-color:#e3a3a3;pointer-events:auto}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#2b2620;color:#f6f2ea;
+  padding:9px 18px;border-radius:20px;font-family:var(--sans);font-size:12.5px;opacity:0;
+  pointer-events:none;transition:opacity .22s;z-index:99}
+#toast.on{opacity:1}
+kbd{font-family:var(--sans);font-size:10px;background:#efe8da;border:1px solid var(--line2);
+  border-radius:3px;padding:1px 4px;color:var(--ink2)}
+
+/* 移动版专用（桌面隐藏） */
+.hd .menu{display:none}
+.hd .srchbtn{display:none}
+#mask{display:none}
+.dhd{display:none}
+.navbar{display:none}
+.colwrap{display:none}
+.dnav{display:none}
+.fab{display:none}
+.fab{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:#fff;
+  color:var(--zhu);line-height:1;cursor:pointer;z-index:55;
+  box-shadow:0 4px 14px rgba(0,0,0,.18);align-items:center;justify-content:center;
+  padding:0;-webkit-tap-highlight-color:transparent;transition:transform .12s ease}
+.fab:active{transform:scale(.92)}
+.fab.on{background:var(--zhu);color:#fff;border-color:var(--zhu)}
+.navbar .navrow{display:flex;align-items:center;gap:6px;min-height:36px}
+.navbar .nav-no{font-family:var(--sans);font-size:12.5px;color:var(--ink2);white-space:nowrap;flex:none}
+.navbar .nav-no b{color:var(--zhu);font-size:14px}
+.navbar .nav-pian{font-family:var(--serif);font-size:11.5px;color:var(--ink3);
+  flex:1 1 0px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 4px}
+.navbar .navbtn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:30px;
+  border:1px solid var(--line2);border-radius:6px;background:#fff;cursor:pointer;font-size:15px;
+  line-height:1;flex:none;padding:0}
+.navbar .navbtn:active{background:var(--hl)}
+.navbar .navbtn:disabled{opacity:.35;cursor:default}
+.navbar .setrow{display:none;gap:8px;align-items:center;overflow-x:auto;white-space:nowrap;
+  padding:0 0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.navbar .setrow::-webkit-scrollbar{display:none}
+.navbar .setrow.open{display:flex}
+.navbar .setrow .cb{display:flex;align-items:center;gap:4px;cursor:pointer;user-select:none;
+  font-family:var(--sans);font-size:12px;color:var(--ink2);flex:none}
+.navbar .setrow select{border:1px solid var(--line2);background:#fff;padding:3px 6px;border-radius:5px;
+  font-size:12px;flex:none}
+.navbar .setrow .tag{font-family:var(--sans);font-size:11.5px;color:var(--ink3);flex:none}
+
+/* 真瀑布流：JS 按高度分列。CSS column-count 会变成「先填满左列再填右列」，
+   阅读顺序变纵向，对照组要的是「同一屏左右可比」，所以必须按高度贪心分配。 */
+.pane .mflow{display:flex;gap:10px;align-items:flex-start}
+.pane .mflow .mcol{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:10px}
+.pane .mflow .card{margin:0}
+.pane .mflow .cb2{font-size:13px;line-height:1.85;padding:9px 10px}
+.pane .mflow .ch{padding:6px 9px;gap:4px}
+.pane .mflow .ch .vn{font-size:12.5px}
+.pane .mflow .evid{font-size:11px;padding:5px 8px}
+.pane .multi2 .base{flex:0 0 100%}
+
+/* 左固定右滑 */
+.pane .pinsplit{display:flex;gap:10px;align-items:stretch;height:100%;max-height:100%;overflow:hidden}
+.pane .pinsplit .pinleft{flex:0 0 44%;max-width:44%;min-width:0;overflow:hidden;display:flex;flex-direction:column}
+.pane .pinsplit .pinright{flex:1 1 0;min-width:0;overflow-y:auto;overflow-x:hidden;
+  -webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:10px;padding-right:2px}
+.pane .pinsplit .card{margin:0}
+.pane .pinsplit .cb2{font-size:13.5px;line-height:1.9;padding:9px 10px}
+.pane .pinsplit .ch{padding:6px 9px;gap:4px}
+.pane .pinsplit .ch .vn{font-size:12.5px}
+.pane .pinsplit .pinhint{font-family:var(--sans);font-size:11px;color:var(--ink3);padding:4px 2px 6px;flex:none}
+
+@media(max-width:900px){aside{width:210px}}
+@media(max-width:820px){
+  body{font-size:16px;padding-top:52px}
+  header{position:fixed;top:0;left:0;right:0;z-index:60}
+  .hd{gap:8px;padding:8px 10px;flex-wrap:nowrap;height:52px}
+  .hd .menu{display:inline-flex;align-items:center;justify-content:center;width:36px;height:34px;
+    border:1px solid var(--line2);border-radius:7px;background:#fff;font-size:17px;cursor:pointer;
+    flex:none;line-height:1}
+  .zsw{margin-left:2px;flex:0 1 auto;min-width:0}
+  .zsw button{padding:6px 9px;font-size:12.5px}
+  .title{display:none}
+  .hd .kb{display:none}
+  .hd .srchbtn{display:inline-flex;align-items:center;justify-content:center;
+    width:36px;height:34px;flex:none;margin-left:auto;border:1px solid var(--line2);
+    border-radius:7px;background:#fff;font-size:16px;cursor:pointer;line-height:1}
+  .search{display:none;flex:1 1 100%;max-width:none;min-width:0}
+  .search.open{display:block}
+  .tabs,.stat{display:none}
+  .integrity{top:56px}
+  aside{position:fixed;left:0;top:0;bottom:0;width:84vw;max-width:340px;height:100dvh;
+    transform:translateX(-101%);transition:transform .22s ease;z-index:70;
+    box-shadow:2px 0 16px rgba(0,0,0,.2)}
+  aside.open{transform:none}
+  #mask.on{display:block;position:fixed;inset:0;background:rgba(0,0,0,.38);z-index:65}
+  .bar{position:static;padding:8px 12px;gap:8px}
+  .bar .kv{display:none}
+  .wrap{display:flex;flex-direction:column;height:calc(100dvh - 52px);overflow:hidden;
+    width:100%;max-width:100vw}
+  main{flex:1;min-height:0;min-width:0;width:100%;overflow-y:auto;overflow-x:hidden;
+    -webkit-overflow-scrolling:touch;padding-bottom:24px}
+  .view{width:100%;min-width:0}
+  .wrap2{padding:10px;width:100%;min-width:0}
+  .pane:has(.pinsplit){height:100%;max-height:100%;display:flex;flex-direction:column;padding-bottom:10px}
+  .pane:has(.pinsplit) .pinsplit{flex:1;min-height:0}
+  .card{max-width:100%;min-width:0}
+  .card .cb2{overflow-wrap:anywhere;word-break:break-word}
+  .it{padding:9px 14px;font-size:14.5px}
+  aside .gh{padding:10px 13px}
+  .tscroll table{white-space:nowrap;font-size:13px}
+  .navbar{display:block;position:sticky;top:0;z-index:25;background:rgba(246,242,234,.97);
+    backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:5px 10px 0;
+    font-family:var(--sans)}
+  #v-cit .navbar,#v-pian .navbar,#v-tp .navbar,#v-rev .navbar,#v-about .navbar,#v-stat .navbar{display:none}
+  #v-cmp .bar{display:none}
+  .dnav{display:block;border-bottom:1px solid var(--line2);background:#f7f2e6}
+  .dnav .dt{font-family:var(--sans);font-size:11px;color:var(--ink3);padding:7px 14px 3px;letter-spacing:.5px}
+  .dnav button{display:flex;width:100%;justify-content:space-between;align-items:center;
+    border:none;background:none;padding:9px 14px;font-family:var(--serif);font-size:14.5px;
+    color:var(--ink2);cursor:pointer;text-align:left}
+  .dnav button.on{color:var(--zhu);font-weight:700;background:var(--hl)}
+  .dhd{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;
+    background:#f1ead9;border-bottom:1px solid var(--line2);font-family:var(--sans);
+    font-size:13px;font-weight:700;color:var(--zhu);position:sticky;top:0;z-index:3}
+  .dhd button{border:none;background:none;font-size:17px;color:var(--ink2);cursor:pointer;padding:2px 8px}
+  .fab{display:flex}
+  .colwrap{display:inline-flex;align-items:center;gap:4px;flex:none}
+  .colwrap .tag{font-family:var(--sans);font-size:11.5px;color:var(--ink3)}
+  .colwrap select{border:1px solid var(--line2);background:#fff;padding:3px 6px;border-radius:5px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<noscript><div style="padding:14px 20px;background:#fdeaea;color:#8c2f22;font-family:sans-serif;font-size:13px">
+本页面需要启用 JavaScript。数据在 data/ 目录，需通过 http(s) 访问（file:// 不支持 fetch）。</div></noscript>
+
+<header>
+  <div class="hd">
+    <button class="menu" id="menu" aria-label="目录">☰</button>
+    <div class="zsw" id="zsw"></div>
+    <div class="title"><span id="ttl">《黄帝内经》三书对照</span><small id="skn"></small></div>
+    <div class="search" id="searchbox">
+      <span class="ic">⌕</span>
+      <input id="q" placeholder="搜条号 / 关键词（如：阴阳、桂枝、刺法）…" autocomplete="off">
+      <button class="clr" id="qclr" title="清空">✕</button>
+    </div>
+    <button class="srchbtn" id="srchbtn" aria-label="搜索">⌕</button>
+    <div class="kb" style="font-family:var(--sans);font-size:11px;color:var(--ink3)">
+      <kbd>j</kbd><kbd>k</kbd> 上下条 · <kbd>/</kbd> 搜索
+    </div>
+  </div>
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-v="cmp">正文对照</button>
+    <button class="tab" data-v="cit">新校正引文<span class="cnt" id="c-cit"></span></button>
+    <button class="tab" data-v="pian">篇级对照</button>
+    <button class="tab" data-v="tp">素问·太素同文<span class="cnt" id="c-tp"></span></button>
+    <button class="tab" data-v="rev">待复核<span class="cnt" id="c-rev"></span></button>
+    <button class="tab" data-v="about">体例说明</button>
+    <button class="tab" data-v="stat">版传统计</button>
+  </div>
+  <div class="stat" id="stat"></div>
+</header>
+<div id="mask"></div>
+
+<div class="wrap">
+  <aside id="side">
+    <div class="dhd"><span>目录</span><button id="dclose" aria-label="关闭">✕</button></div>
+    <div class="dnav" id="dnav"></div>
+    <div id="sidelist"></div>
+  </aside>
+  <main>
+    <section class="view on" id="v-cmp">
+      <div class="navbar" id="navbar">
+        <div class="navrow">
+          <span class="nav-no"><b id="nav-cur">-</b> / <span id="nav-all">-</span> 段</span>
+          <span class="nav-pian" id="nav-pian"></span>
+          <button class="navbtn" id="nav-up" aria-label="上一条">↑</button>
+          <button class="navbtn" id="nav-dn" aria-label="下一条">↓</button>
+          <button class="navbtn" id="nav-set" aria-label="设置">⚙</button>
+        </div>
+        <div class="setrow" id="setrow">
+          <span class="cb"><input type="checkbox" id="fDiff2"> 只看有异文</span>
+          <span class="cb"><input type="checkbox" id="fSame2"> 只看全同</span>
+          <span class="colwrap" id="colwrap2"></span>
+          <span class="tag" id="set-note"></span>
+        </div>
+      </div>
+      <div class="bar">
+        <span class="cb"><input type="checkbox" id="fDiff"> 只看有异文</span>
+        <span class="cb"><input type="checkbox" id="fSame"> 只看全同</span>
+        <span class="sp"></span>
+        <span id="cnt"></span>
+        <span class="kv" style="color:var(--ink3)">← 点左侧条目看对照</span>
+        <button id="copy">复制本条 Markdown</button>
+      </div>
+      <div class="wrap2" style="padding-bottom:0"><div id="notice"></div></div>
+      <div class="wrap2 pane" id="detail"></div>
+    </section>
+
+    <section class="view" id="v-cit">
+      <div class="bar"><span class="kv">新校正所引佚本异文。引文层是独立证据：所引之书多已亡佚，此为其残影。</span>
+        <span class="sp"></span><span id="cnt-cit"></span></div>
+      <div class="wrap2"><div id="citbox"></div></div>
+    </section>
+
+    <section class="view" id="v-pian">
+      <div class="bar"><span class="kv">各版篇目有无、篇题异写、卷制对照</span></div>
+      <div class="wrap2"><div id="pianbox"></div></div>
+    </section>
+
+    <section class="view" id="v-tp">
+      <div class="bar"><span class="kv">素问 × 太素 高置信同文段。跨书对照，不作篇级矩阵——太素是类编本，坐标不同。</span></div>
+      <div class="wrap2"><div id="tpbox"></div></div>
+    </section>
+
+    <section class="view" id="v-rev">
+      <div class="bar"><span class="kv">低置信匹配与待判条目</span></div>
+      <div class="wrap2"><div id="revbox"></div></div>
+    </section>
+
+    <section class="view" id="v-about">
+      <div class="wrap2"><div id="aboutbox"></div></div>
+    </section>
+
+    <section class="view" id="v-stat">
+      <div class="wrap2"><div id="statbox"></div></div>
+    </section>
+  </main>
+</div>
+<div id="toast"></div>
+<button id="fab" class="fab" aria-label="切换单列/双列" title="切换单列/双列">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+    <rect x="3" y="4" width="7.5" height="16" rx="1.2"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.2"/>
+  </svg>
+</button>
+
+<script>
+let ZONES = [], ZI = 0, D = null, VERS = [], CH = [], cur = null, curTab = 'cmp';
+const $ = s => document.querySelector(s);
+const esc = s => (s==null?'':String(s)).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const mk = s => esc(s).replace(/【([^】]*)】/g, '<mark>$1</mark>');
+const CF = {'高置信':'t-hi','中置信':'t-mid','低置信':'t-low'};
+const BASE = () => (D && D.baseLabel) || '底本';
+const hasDiff = it => VERS.some(v => it.v && it.v[v] && /【/.test((it.v[v].d)||''));
+const anyText = () => VERS.some(v => (D.items||[]).some(it => it.v && it.v[v] && it.v[v].ok));
+
+/* ---------- 目录 ---------- */
+function matchFn(){
+  const q = ($('#q').value||'').trim();
+  const fD = $('#fDiff').checked, fS = $('#fSame').checked;
+  return it => {
+    if (fD && !hasDiff(it)) return false;
+    if (fS && hasDiff(it)) return false;
+    if (q){
+      const hay = it.n + ' ' + (it.pian||'') + ' ' + (it.s||'') + ' ' +
+        VERS.map(v => (it.v&&it.v[v]&&it.v[v].ok) ? (it.v[v].t||'') : '').join(' ') +
+        (it.note||'');
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  };
+}
+function buildSide(){
+  const m = matchFn();
+  const g = new Map();
+  (D.items||[]).filter(m).forEach(it => {
+    const k = it.pian || '(未分篇)';
+    if (!g.has(k)) g.set(k, []);
+    g.get(k).push(it);
+  });
+  let h = '';
+  for (const [k, arr] of g){
+    h += `<div class="grp"><div class="gh"><span>${esc(k)}</span><span class="c">${arr.length}</span></div><div>`;
+    for (const it of arr){
+      const d = hasDiff(it);
+      h += `<div class="it ${cur&&cur.n===it.n?'on':''}" data-n="${it.n}">
+        <span class="n">${it.sq||it.n}</span><span class="t">${esc((it.s||it.note||'').slice(0,20))}</span>
+        <span class="dot ${d?'d':''}"></span></div>`;
+    }
+    h += '</div></div>';
+  }
+  $('#sidelist').innerHTML = h || '<div class="empty">无匹配条目</div>';
+  const n = (D.items||[]).filter(m).length;
+  $('#cnt').textContent = n + ' / ' + (D.items||[]).length + ' 段';
+  syncFilters();
+}
+
+/* ---------- 瀑布流 ---------- */
+function flowCards(cards){
+  const flow = $('#detail .mflow'); if (!flow) return;
+  const cols = [...flow.querySelectorAll('.mcol')];
+  const hs = cols.map(() => 0);
+  for (const html of cards){
+    let k = 0;
+    for (let i = 1; i < hs.length; i++) if (hs[i] < hs[k] - .5) k = i;
+    const t = document.createElement('div'); t.innerHTML = html;
+    const node = t.firstElementChild;
+    cols[k].appendChild(node);
+    hs[k] += node.offsetHeight + 10;
+  }
+}
+function fitPin(){
+  const ps = $('#detail .pinsplit'); if (!ps) return;
+  const main = document.querySelector('main'); if (!main) return;
+  const nav = $('#navbar');
+  const navH = (nav && getComputedStyle(nav).display !== 'none') ? nav.offsetHeight : 0;
+  const det = $('#detail');
+  const pT = parseFloat(getComputedStyle(det).paddingTop)||0;
+  const pB = parseFloat(getComputedStyle(det).paddingBottom)||0;
+  ps.style.height = Math.max(240, main.clientHeight - navH - pT - pB - 4) + 'px';
+}
+
+/* ---------- 详情 ---------- */
+function select(n){
+  const it = (D.items||[]).find(x => x.n === n); if (!it) return;
+  cur = it;
+  const pane = $('#detail');
+  const mode = ($('#colsel')&&$('#colsel').value)||'1';
+  const cols = +mode || 1;
+  let base = `<div class="card base"><div class="ch"><span class="vn">${esc(BASE())}</span>
+    <span class="pg">${esc(it.pian||'')}${it.id?' · '+esc(it.id):''}</span></div>
+    <div class="cb2">${mk(it.s || (it.no?'（本段仅存注文，无经文）':'（本段为空）'))}</div>
+    ${it.head?'<div class="evid">本条内容即篇题行，底本于此只存篇题，无独立正文</div>':''}</div>`;
+  const cards = [];
+  const versHaveText = anyText();
+  if (versHaveText){
+    for (const v of VERS){
+      const c = (it.v||{})[v];
+      if (!c) continue;
+      if (c.ok){
+        cards.push(`<div class="card"><div class="ch"><span class="vn">${esc(v)}</span>
+          <span class="tag ${CF[c.cf]||'t-hi'}">${esc(c.cf||'')}</span></div>
+          <div class="cb2">${mk(c.d||c.t||'')}</div></div>`);
+      } else {
+        cards.push(`<div class="card"><div class="ch"><span class="vn" style="color:var(--ink3)">${esc(v)}</span>
+          <span class="tag t-none">此版无</span></div>
+          <div class="cb2" style="color:var(--ink3);font-size:13.5px">${esc(c.rs||'')}
+          <div class="evid">依据：${esc(c.ev||'')}</div></div></div>`);
+      }
+    }
+  }
+  const nts = (D.notes||{})[String(it.n)];
+  if (nts) for (const vn of Object.keys(nts)){
+    const ps = String(nts[vn]).split('\n').filter(x=>x.trim());
+    cards.push(`<div class="card" style="border-left:3px solid var(--gold)">
+      <div class="ch"><span class="vn">${esc(vn)}</span><span class="pg">${ps.length} 段</span></div>
+      <div class="cb2" style="font-size:13.5px;line-height:1.85">${ps.map(esc).join('<br>')}</div></div>`);
+  }
+  if (mode === 'pin' && cards.length){
+    pane.innerHTML = `<div class="pinsplit"><div class="pinleft">${base}</div>
+      <div class="pinright"><div class="pinhint">↑ 左为${esc(BASE())}，右侧上下滑动（${cards.length} 卡）</div>
+      ${cards.join('')}</div></div>`;
+    fitPin();
+  } else if (cols > 1 && cards.length){
+    pane.innerHTML = base + `<div class="mflow" data-cols="${cols}">` +
+      Array.from({length: cols}, () => '<div class="mcol"></div>').join('') + '</div>';
+    flowCards(cards);
+  } else {
+    pane.innerHTML = base + cards.join('');
+  }
+  document.querySelector('main').scrollTop = 0;
+  document.querySelectorAll('#side .it').forEach(el =>
+    el.classList.toggle('on', cur && +el.dataset.n === cur.n));
+  updateNav();
+  try { history.replaceState(null,'','#'+it.n); } catch(e){}
+}
+
+/* ---------- 移动导航条 ---------- */
+function visList(){ return [...document.querySelectorAll('#side .it')].map(x => +x.dataset.n); }
+function updateNav(){
+  const tot = (D && (D.expect || (D.items||[]).length)) || 0;
+  $('#nav-all').textContent = tot;
+  if (!cur) return;
+  $('#nav-cur').textContent = cur.sq || cur.n;
+  const t = (cur.pian||'').replace(/\s+/g,' ').trim();
+  $('#nav-pian').textContent = t; $('#nav-pian').title = t;
+  const vis = visList(), i = vis.indexOf(cur.n);
+  $('#nav-up').disabled = i <= 0;
+  $('#nav-dn').disabled = i < 0 || i >= vis.length - 1;
+}
+function stepSel(d){
+  const vis = visList(); if (!vis.length) return;
+  let i = cur ? vis.indexOf(cur.n) : -1;
+  i = i < 0 ? 0 : Math.min(vis.length-1, Math.max(0, i+d));
+  select(vis[i]);
+  const el = document.querySelector(`#side .it[data-n="${vis[i]}"]`);
+  if (el) el.scrollIntoView({block:'nearest'});
+}
+
+/* ---------- 统计条 ---------- */
+function buildStat(){
+  const items = D.items||[];
+  const diff = items.filter(hasDiff).length;
+  let rows = [`<span class="u" data-a="all">${esc(D.name||'')} <b>${items.length}</b> 段</span>`];
+  if (diff) rows.push(`<span class="u" data-a="diff">有异文 <b>${diff}</b> 段</span>`);
+  rows.push(`<span class="u">${esc(BASE())}</span>`);
+  for (const v of VERS){
+    const s = (D.stats||{})[v] || {};
+    rows.push(`<span class="u">${esc(v)}：有 <b>${s.hit??0}</b> · 异 <b>${s.diff??0}</b> · 无 <b>${s.miss??0}</b></span>`);
+  }
+  $('#stat').innerHTML = rows.join('');
+  $('#stat').querySelectorAll('.u[data-a]').forEach(el => el.onclick = () => {
+    if (el.dataset.a === 'all'){ $('#fDiff').checked=false; $('#fSame').checked=false; }
+    if (el.dataset.a === 'diff'){ $('#fDiff').checked=true; $('#fSame').checked=false; }
+    buildSide(); syncFilters();
+  });
+}
+
+/* ---------- 引文 ---------- */
+function buildCit(){
+  const cits = D.cits||[];
+  const box = $('#citbox');
+  $('#c-cit').textContent = cits.length || '';
+  $('#cnt-cit').textContent = cits.length + ' 条';
+  if (!cits.length){ box.innerHTML = '<div class="empty">本区无新校正引文数据（引文层仅在素问区建立）</div>'; return; }
+  const g = new Map();
+  for (const c of cits){
+    const k = c.w || '(未名本)';
+    if (!g.has(k)) g.set(k, []);
+    g.get(k).push(c);
+  }
+  let h = '<div class="caveat">按被引之书分组。所引之书多已亡佚（全元起本、太素、甲乙经等），' +
+    '此处所记为宋校医书局诸臣所见之读法，与今本不同者尤有价值。<b>只登记差异，不判正误。</b></div>';
+  for (const [k, arr] of [...g.entries()].sort((a,b)=>b[1].length-a[1].length)){
+    h += `<div class="card"><div class="ch"><span class="vn">${esc(k)}</span>
+      <span class="pg">${arr.length} 条</span></div><div class="cb2" style="font-size:13.5px">`;
+    for (const c of arr.slice(0, 400)){
+      h += `<div style="margin-bottom:9px;padding-bottom:8px;border-bottom:1px dashed var(--line)">
+        <span class="pg">${esc(c.it||'')}</span>
+        <span class="kv" style="margin-left:6px">${(c.cl||[]).map(x=>`<b>${esc(x)}</b>`).join(' · ')}</span>
+        <div style="margin-top:2px">${mk(c.raw||c.r||'')}</div></div>`;
+    }
+    if (arr.length > 400) h += `<div class="kv">…… 其余 ${arr.length-400} 条略（完整数据见 data/suwen.json）</div>`;
+    h += '</div></div>';
+  }
+  box.innerHTML = h;
+}
+
+/* ---------- 篇级 ---------- */
+function buildPian(){
+  const chs = D.chapters||[], cm = D.cm||{}, tv = D.tv||[], vols = D.vols||[], gaps = D.gaps||[];
+  const wsInCm = [...new Set(Object.values(cm).flatMap(o => Object.keys(o||{})))];
+  const WS = D.wshort || {};
+  const wn = w => WS[w] || w;
+  let h = '';
+  if (D.caveat) h += `<div class="caveat">${esc(D.caveat)}</div>`;
+
+  if (gaps.length){
+    h += `<div class="card"><div class="ch"><span class="vn">目录有、正文未定位</span>
+      <span class="pg">${gaps.length} 篇</span></div><div class="cb2" style="font-size:13.5px">`;
+    for (const g of gaps) h += `<div style="margin-bottom:6px"><b>${esc(g.t)}</b>
+      <span class="pg">${esc(g.toc)}</span><div class="evid">${esc(g.reason)}</div></div>`;
+    h += '</div></div>';
+  }
+
+  if (chs.length){
+    h += `<div class="card"><div class="ch"><span class="vn">篇目一览</span>
+      <span class="pg">${chs.length} 篇</span></div>
+      <div class="cb2" style="padding:0"><div class="tscroll"><table><thead><tr>
+      <th style="width:60px">篇次</th><th>篇名</th><th style="width:110px">编号</th>
+      ${wsInCm.length?wsInCm.map(w=>`<th title="${esc(w)}">${esc(wn(w))}</th>`).join(''):'<th>段落</th>'}
+      </tr></thead><tbody>`;
+    for (const c of chs){
+      const row = (cm||{})[c.id] || {};
+      h += `<tr><td class="kv">${c.no??''}</td><td>${esc(c.t)}</td><td class="kv">${esc(c.id)}</td>`;
+      if (wsInCm.length){
+        for (const w of wsInCm){
+          const e = row[w];
+          h += e ? `<td class="kv">${e.p==='present'?'有':e.p==='absent'?'<span style="color:#c4bcaa">无</span>':esc(e.p||'')}</td>`
+                 : '<td class="no">—</td>';
+        }
+      } else h += `<td class="kv">${c.paras??''}</td>`;
+      h += '</tr>';
+    }
+    h += '</tbody></table></div></div></div>';
+  }
+
+  if (tv.length){
+    h += `<div class="card"><div class="ch"><span class="vn">篇题异写</span>
+      <span class="pg">${tv.length} 处</span></div><div class="cb2" style="font-size:13.5px">`;
+    for (const t of tv){
+      h += `<div style="margin-bottom:8px"><span class="pg">${esc(t.ch)}</span>
+        <div>${(t.v||[]).map(x=>`<b>${esc(x[0])}</b>：${esc(x[1])}`).join('　')}</div>
+        <div class="evid">性质：${esc(t.n||'')}</div></div>`;
+    }
+    h += '</div></div>';
+  }
+
+  if (vols.length){
+    h += `<div class="card"><div class="ch"><span class="vn">卷制对照</span>
+      <span class="pg">${vols.length} 行</span></div><div class="cb2" style="padding:0">
+      <div class="tscroll"><table><thead><tr><th>见证</th><th>卷</th><th>首单元</th><th>末单元</th><th>单元数</th></tr></thead><tbody>`;
+    for (const v of vols.slice(0,300)){
+      h += `<tr><td class="kv" title="${esc(v.witness_id||'')}">${esc(wn(v.witness_id||''))}</td><td>${esc(v.volume_label||'')}</td>
+        <td class="kv">${esc(v.first_unit||'')}</td><td class="kv">${esc(v.last_unit||'')}</td>
+        <td class="kv">${esc(v.unit_count||'')}</td></tr>`;
+    }
+    h += '</tbody></table></div></div></div>';
+  }
+
+  if (!chs.length && !tv.length && !vols.length) h = '<div class="empty">本区无篇级数据</div>';
+  $('#pianbox').innerHTML = h;
+}
+
+/* ---------- 同文 ---------- */
+function buildTp(){
+  const tp = D.tp||[];
+  $('#c-tp').textContent = tp.length || '';
+  if (!tp.length){ $('#tpbox').innerHTML = '<div class="empty">本区无同文数据</div>'; return; }
+  let h = `<div class="caveat">太素为类编本（按主题重排），与素问篇章本是多对多关系。
+    以下是字符相似度筛出的高置信同文候选，<b>只作同文线索，不构成篇次对应</b>。</div>
+    <div class="card"><div class="cb2" style="padding:0"><div class="tscroll"><table>
+    <thead><tr><th style="width:90px">太素单元</th><th style="width:110px">素问条</th>
+    <th style="width:70px">相似度</th><th>同文片段</th></tr></thead><tbody>`;
+  for (const r of tp){
+    h += `<tr><td class="kv">${esc(r.taisu_unit_id||'')}</td><td class="kv">${esc(r.suwen_passage_id||'')}</td>
+      <td class="kv">${esc(r.ratio||'')}</td><td>${esc((r.matched_text||'').slice(0,60))}</td></tr>`;
+  }
+  h += '</tbody></table></div></div></div>';
+  $('#tpbox').innerHTML = h;
+}
+
+/* ---------- 待复核 ---------- */
+function buildRev(){
+  const rv = D.review||[];
+  $('#c-rev').textContent = rv.length || '';
+  if (!rv.length){ $('#revbox').innerHTML = '<div class="empty">本区无待复核条目</div>'; return; }
+  let h = `<div class="card"><div class="ch"><span class="vn">待复核</span>
+    <span class="pg">${rv.length} 条</span></div><div class="cb2" style="padding:0">
+    <div class="tscroll"><table><thead><tr><th style="width:80px">编号</th><th>问题</th>
+    <th style="width:300px">依据</th></tr></thead><tbody>`;
+  for (const r of rv){
+    h += `<tr><td class="kv">${esc(r.id||r.item_id||'')}</td><td>${esc(r.question||r.q||'')}</td>
+      <td class="evid" style="margin:0">${esc(r.evidence||r.ev||'')}</td></tr>`;
+  }
+  h += '</tbody></table></div></div></div>';
+  $('#revbox').innerHTML = h;
+}
+
+/* ---------- 体例 ---------- */
+function buildAbout(){
+  const d = D, items = d.items||[];
+  const pgRange = (list) => { const a = list.filter(x=>x).map(Number); return a.length ? Math.min(...a)+'–'+Math.max(...a) : '—'; };
+  let h = `<div class="card"><div class="ch"><span class="vn">这是什么</span></div>
+  <div class="cb2" style="font-size:14px">
+  《黄帝内经》三书（素问 / 灵枢 / 太素）的多版本与多层面对照。顶部三格切换三书，
+  <b>三书各有独立的编号空间，不可混为一书</b>。<br><br>
+  当前区：<b>${esc(d.name||'')}</b>，${items.length} 段，底本为「${esc(d.baseLabel||'')}」。<br>
+  条界来源：${esc((d.skel||{})['子层']||'—')}。<br>
+  <b>条号不是原书自报</b>——素问、灵枢原书无逐条编号，此处的条是本整理工程的切分单位，
+  切分依据：${esc((d.skel||{})['子层']||'')}。引用时须注明这一点。
+  </div></div>`;
+
+  if (d.caveat) h += `<div class="card"><div class="ch"><span class="vn">本区限制</span></div>
+    <div class="cb2" style="font-size:14px">${esc(d.caveat)}</div></div>`;
+
+  h += `<div class="card"><div class="ch"><span class="vn">怎么读</span></div>
+  <div class="cb2" style="font-size:14px;line-height:1.9">
+  <b>经文对照</b> —— 以底本为主卡，其余各版并排。<mark style="padding:0 2px">黄色底</mark>标出与底本不同之处，
+  点开即见各版作何字。没有标色的地方就是各版一致。<br>
+  <b>「此版无」</b> —— 一律注明原因与依据，不以推测填补。理由分：本版仅残卷 / 本版脱此条 / 无转录文本。<br>
+  <b>注文</b> —— 金边卡片，挂在条下。太素为注本体，注文 295,990 字，远多于经文 110,129 字，
+  读太素须经注并看。<br>
+  <b>移动端</b> —— 右下角圆钮切换「单列 ⇄ 双列」。双列是真瀑布流（按卡片高度贪心分列），
+  不是 CSS 分栏，所以左右顺序仍然是从上到下、从左到右。
+  </div></div>`;
+
+  if ((D.cits||[]).length){
+    h += `<div class="card"><div class="ch"><span class="vn">引文数为什么是三个数</span></div>
+    <div class="cb2" style="font-size:14px;line-height:1.9">
+    同一批新校正引文，项目里有三个数并存，<b>至今未归一</b>：<br>
+    · <b>551</b> —— 本页所显示，只收能归类到具体被引之书者（旧交付件口径）<br>
+    · <b>785</b> —— 主库 <code>citation</code> 表现行行数<br>
+    · <b>1539</b> —— P8 包全量重扫结果，含 754 条新增，因 <code>claim_type</code>
+      有 5 个值不落主库 CHECK 枚举，<b>尚未回写</b><br>
+    三者不是「漏扫」，是「口径未统一」。本页不擅自挑一个当准，只标出来。
+    要问差异明细，见 <code>03_任务流/10_派发/MUSE_M2_SS_20261114_r1_LIGHT.zip</code>。
+    </div></div>`;
+  }
+  h += `<div class="card"><div class="ch"><span class="vn">口径与不做什么</span></div>
+  <div class="cb2" style="font-size:14px;line-height:1.9">
+  · <b>只登记差异，不判正误。</b>表中不出现「正」「误」「当作某字」，除引用原文。<br>
+  · <b>同版系不互校。</b>同一副版片的两个印本互校，产出的「差异」几乎全是转录误差。<br>
+  · <b>繁简与异体照录。</b>素问 W1/W2 两位见证原字皆繁体，页面照录，不转简体。<br>
+  · <b>登记 ≠ 收到 ≠ 校过。</b>本页只呈现已做到的那一步。<br>
+  · <b>异文两个数：</b>有异文的段 <b>1275</b>，散块合计 <b>3349</b>。两个数同源、内部自洽
+  （一段可含多块）。但若拿原文重跑 difflib，得 4,663（原字）/ 4,190（繁简归一后），
+  与 3349 不等——<b>3349 的生成算法未留文档</b>，只存于 v1 对齐结果中。对外引用请连同口径一起说。
+  </div></div>`;
+
+  if (VERS.length){
+    h += `<div class="card"><div class="ch"><span class="vn">本区各版统计</span></div>
+    <div class="cb2" style="padding:0"><div class="tscroll"><table>
+    <thead><tr><th>版本</th><th>有此段</th><th>与底本有异</th><th>此版无</th></tr></thead><tbody>`;
+    for (const v of VERS){
+      const s = (d.stats||{})[v]||{};
+      h += `<tr><td><b>${esc(v)}</b></td><td class="kv">${s.hit??0}</td>
+        <td class="kv">${s.diff??0}</td><td class="kv">${s.miss??0}</td></tr>`;
+    }
+    h += '</tbody></table></div></div></div>';
+  }
+  $('#aboutbox').innerHTML = h;
+}
+
+/* ---------- 版传统计 ---------- */
+function buildStatPage(){
+  let h = `<div class="card"><div class="ch"><span class="vn">${esc(D.name||'')}</span>
+    <span class="pg">${(D.items||[]).length} 段 / ${(D.chapters||[]).length} 篇</span></div>
+    <div class="cb2" style="font-size:14px">
+    底本：<b>${esc(D.baseLabel||'')}</b><br>
+    对照版本：${VERS.length?VERS.map(v=>`<b>${esc(v)}</b>`).join('、'):'<span style="color:var(--ink3)">无（本区单版）</span>'}<br>
+    注文条目：${Object.keys(D.notes||{}).length}<br>
+    新校正引文：${(D.cits||[]).length}<br>
+    篇题异写：${(D.tv||[]).length}<br>
+    卷制对照：${(D.vols||[]).length}<br>
+    素问·太素同文：${(D.tp||[]).length}<br>
+    待复核：${(D.review||[]).length}
+    </div></div>`;
+  if (VERS.length){
+    h += `<div class="card"><div class="ch"><span class="vn">各版覆盖率</span></div>
+      <div class="cb2" style="padding:0"><div class="tscroll"><table>
+      <thead><tr><th>版本</th><th>有此段</th><th>覆盖率</th><th>异文段</th></tr></thead><tbody>`;
+    const tot = (D.items||[]).length;
+    for (const v of VERS){
+      const s = (D.statistics||D.stats||{})[v]||{};
+      const hit = s.hit ?? 0;
+      h += `<tr><td><b>${esc(v)}</b></td><td class="kv">${hit}</td>
+        <td class="kv">${tot?(hit/tot*100).toFixed(1):'—'}%</td><td class="kv">${s.diff??0}</td></tr>`;
+    }
+    h += '</tbody></table></div></div></div>';
+  }
+  $('#statbox').innerHTML = h;
+}
+
+/* ---------- 自检 ---------- */
+let _t = null;
+function banner(msg, bad){
+  let d = document.getElementById('integrity');
+  if (!d){ d = document.createElement('div'); d.id='integrity'; document.body.appendChild(d); }
+  d.className = 'integrity' + (bad?' bad':'');
+  d.textContent = msg; d.style.display='block'; d.classList.remove('hide');
+  if (_t) clearTimeout(_t);
+  if (!bad){ _t = setTimeout(()=>{ d.classList.add('hide');
+    setTimeout(()=>{ if (d.classList.contains('hide')) d.style.display='none'; },500); },3000); }
+}
+function checkIntegrity(){
+  const e = [];
+  if (!D || !D.items) e.push('数据未载入');
+  else {
+    if (D.expect && D.items.length !== D.expect) e.push('条数 '+D.items.length+' ≠ '+D.expect);
+    const blank = D.items.filter(it => !(it.s||'').trim() && !(it.note||'') && !(D.notes||{})[it.n]).length;
+    if (blank) e.push(blank+' 段无任何文本');
+    const n = (D.items||[]).length;
+    const withNote = Object.keys(D.notes||{}).length;
+    if (withNote > n) e.push('注文条数超过段数');
+  }
+  if (e.length){ banner('⚠ 数据完整性自检未通过：'+e.join('；'), true); return false; }
+  banner('✓ 自检通过：'+D.items.length+' 段 × '+(VERS.length||1)+' 层'+
+    ((D.chapters||[]).length?('，'+D.chapters.length+' 篇'):''), false);
+  return true;
+}
+function toast(t){ const e=$('#toast'); e.textContent=t; e.classList.add('on');
+  setTimeout(()=>e.classList.remove('on'),1600); }
+
+/* ---------- 装载 ---------- */
+function fillSel(){
+  const cw = $('#colwrap2');
+  if (cw) cw.innerHTML = '<span class="tag">视图</span><select id="colsel">'
+    + '<option value="1">单列</option><option value="2">双列</option>'
+    + '<option value="3">三列</option><option value="pin">左固定右滑</option></select>';
+  bindColsel();
+}
+function bindColsel(){
+  const c = $('#colsel'); if (!c) return;
+  c.onchange = () => { if (cur) select(cur.n); };
+}
+function buildDnav(){
+  const box = $('#dnav'); if (!box) return;
+  const T = [...document.querySelectorAll('#tabs .tab')];
+  box.innerHTML = '<div class="dt">视图</div>' + T.map(t =>
+    `<button data-v="${t.dataset.v}">${esc(t.textContent.replace(/\s+/g,''))}</button>`).join('');
+  box.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const t = document.querySelector(`#tabs .tab[data-v="${b.dataset.v}"]`);
+    if (t) t.click(); drawer(false);
+  });
+  syncDnav();
+}
+function syncDnav(){
+  document.querySelectorAll('#dnav button').forEach(b =>
+    b.classList.toggle('on', b.dataset.v === curTab));
+}
+function drawer(open){
+  const a = $('#side'); if (!a) return;
+  a.classList.toggle('open', !!open);
+  $('#mask').classList.toggle('on', !!open);
+  if (open){ const s = a.querySelector('.it.on');
+    a.scrollTop = s ? Math.max(0, s.offsetTop-70) : 0; }
+}
+const isNarrow = () => matchMedia('(max-width:820px)').matches;
+
+function loadZone(i){
+  const z = ZONES[i]; if (!z) return;
+  ZI = i; D = z.data || {}; VERS = D.vers || [];
+  CH = D.chapters || []; cur = null; curTab = 'cmp';
+  $('#ttl').textContent = z.title || (z.name||'')+'对照';
+  $('#skn').textContent = (D.skel||{})['名称'] || z.sub || '';
+  document.title = $('#ttl').textContent;
+  document.querySelectorAll('#zsw button').forEach((b,k)=>b.classList.toggle('on', k===i));
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on', b.dataset.v==='cmp'));
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on', v.id==='v-cmp'));
+  ['#detail','#citbox','#pianbox','#tpbox','#revbox','#aboutbox','#statbox']
+    .forEach(s=>{ const e=$(s); if(e) e.innerHTML=''; });
+  $('#q').value=''; $('#qclr').style.display='none';
+  $('#fDiff').checked=false; $('#fSame').checked=false;
+  $('#notice').innerHTML = D.caveat
+    ? `<div class="caveat" style="margin-bottom:4px">${esc(D.caveat)}</div>` : '';
+  refreshCounts(); fillSel(); buildDnav(); checkIntegrity();
+  buildStat(); buildSide(); buildCit(); buildPian(); buildTp(); buildRev();
+  buildAbout(); buildStatPage();
+  wrapTables();
+  const pre = (D.skel||{}).id && location.hash;
+  const h = +String(location.hash||'').replace('#','');
+  // 首条优先取有正文的段：太素第 1 段是纯注文页，直接开在那里容易误以为「没有经文」
+  const firstBody = (D.items||[]).find(x => (x.s||'').trim()) || D.items[0] || {};
+  select((h && D.items.some(x=>x.n===h)) ? h : firstBody.n);
+  $('#side').scrollTop = 0;
+  try { const u = new URL(location.href); u.searchParams.set('zone', i);
+    history.replaceState(null,'',u.href); } catch(e){}
+}
+function wrapTables(){
+  document.querySelectorAll('main table').forEach(t => {
+    const p = t.parentElement;
+    if (p && p.classList.contains('tscroll')) return;
+    const d = document.createElement('div'); d.className='tscroll';
+    p.insertBefore(d, t); d.appendChild(t);
+  });
+}
+function refreshCounts(){
+  $('#c-cit').textContent = (D.cits||[]).length || '';
+  $('#c-tp').textContent = (D.tp||[]).length || '';
+  $('#c-rev').textContent = (D.review||[]).length || '';
+}
+function syncFilters(){
+  if ($('#fDiff2')) $('#fDiff2').checked = $('#fDiff').checked;
+  if ($('#fSame2')) $('#fSame2').checked = $('#fSame').checked;
+  const n = (D.items||[]).filter(matchFn()).length;
+  $('#set-note').textContent = n + ' / ' + (D.items||[]).length;
+}
+
+/* ---------- 事件 ---------- */
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+  document.querySelectorAll('.view').forEach(x=>x.classList.remove('on'));
+  t.classList.add('on'); curTab = t.dataset.v;
+  $('#v-'+curTab).classList.add('on');
+  if (curTab === 'cmp') buildSide();
+  document.querySelector('main').scrollTop = 0;
+  syncDnav();
+});
+$('#menu').onclick = () => drawer(!$('#side').classList.contains('open'));
+$('#mask').onclick = () => drawer(false);
+$('#dclose').onclick = () => drawer(false);
+$('#side').addEventListener('click', e => {
+  const el = e.target.closest('.it');
+  if (el){ select(+el.dataset.n); if (isNarrow()) drawer(false); return; }
+  const gh = e.target.closest('.gh');
+  if (gh){ const b = gh.nextElementSibling;
+    b.style.display = (b.style.display === 'none') ? 'block' : 'none'; }
+});
+$('#q').oninput = () => { $('#qclr').style.display = $('#q').value ? 'block':'none'; buildSide(); };
+$('#qclr').onclick = () => { $('#q').value=''; $('#qclr').style.display='none'; buildSide(); $('#q').focus(); };
+$('#fDiff').onchange = () => { buildSide(); syncFilters(); };
+$('#fSame').onchange = () => { buildSide(); syncFilters(); };
+$('#fDiff2').onchange = () => { $('#fDiff').checked = $('#fDiff2').checked; buildSide(); syncFilters(); };
+$('#fSame2').onchange = () => { $('#fSame').checked = $('#fSame2').checked; buildSide(); syncFilters(); };
+$('#srchbtn').onclick = () => {
+  const s = $('#searchbox'), o = !s.classList.contains('open');
+  s.classList.toggle('open', o);
+  if (o) $('#q').focus(); else $('#q').blur();
+};
+$('#nav-up').onclick = () => stepSel(-1);
+$('#nav-dn').onclick = () => stepSel(1);
+$('#nav-set').onclick = () => {
+  const r = $('#setrow'), o = !r.classList.contains('open');
+  r.classList.toggle('open', o);
+  $('#nav-set').style.background = o ? 'var(--hl)' : '#fff';
+};
+$('#fab').onclick = () => {
+  const c = $('#colsel'); if (!c) return;
+  const two = !(c.value === '1');
+  c.value = two ? '1' : '2';
+  $('#fab').classList.toggle('on', !two);
+  if (cur) select(cur.n);
+  toast(c.value === '1' ? '单列' : '双列对照');
+};
+$('#copy').onclick = () => {
+  if (!cur) return;
+  let md = `### ${D.name} 第 ${cur.sq||cur.n} 段〔${cur.pian||''}〕\n\n` +
+    `**${BASE()}**：${cur.s||''}\n`;
+  for (const v of VERS){
+    const c = (cur.v||{})[v]; if (!c) continue;
+    md += c.ok ? `- **${v}**（${c.cf}）：${c.t||''}\n`
+               : `- **${v}**：此版无 —— ${c.rs}。依据：${c.ev}\n`;
+  }
+  const nt = (D.notes||{})[String(cur.n)];
+  if (nt) for (const k of Object.keys(nt)) md += `\n**${k}**：${nt[k]}\n`;
+  navigator.clipboard.writeText(md).then(()=>toast('已复制'), ()=>toast('复制失败，请手动选取'));
+};
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT'){
+    if (e.key === 'Escape') e.target.blur(); return;
+  }
+  if (e.key === 'Escape'){ drawer(false); return; }
+  if (e.key === '/'){ e.preventDefault(); $('#q').focus(); return; }
+  if (curTab !== 'cmp') return;
+  if (e.key === 'j' || e.key === 'k') stepSel(e.key === 'j' ? 1 : -1);
+});
+window.addEventListener('resize', () => { if ($('#detail .pinsplit')) fitPin(); });
+window.addEventListener('error', e => toast('出错了：'+e.message));
+
+/* ---------- 启动 ---------- */
+(async function(){
+  try {
+    const r = await fetch('data/zones.json', {cache:'no-store'});
+    if (!r.ok) throw new Error('HTTP '+r.status);
+    ZONES = await r.json();
+  } catch(err){
+    banner('数据加载失败：'+err.message+'（需通过 http(s) 访问；file:// 不支持 fetch）', true);
+    return;
+  }
+  const sw = $('#zsw');
+  ZONES.forEach((z,i)=>{
+    const b = document.createElement('button');
+    b.textContent = z.name || z.id;
+    if (z.sub) b.title = z.sub;
+    b.onclick = () => { drawer(false); loadZone(i); };
+    sw.appendChild(b);
+  });
+  const m = /[?&]zone=(\d+)/.exec(location.search);
+  loadZone(m ? Math.min(+m[1], ZONES.length-1) : 0);
+  const t = new URLSearchParams(location.search).get('tab');
+  if (t){ const b = document.querySelector(`.tab[data-v="${t}"]`); if (b) b.click(); }
+})();
+</script>
+</body>
+</html>
