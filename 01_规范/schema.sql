@@ -74,6 +74,20 @@ CREATE TABLE IF NOT EXISTS chapter_map (
 );
 
 -- ------------------------------------------------------------
+-- 3b. passage_layer —— 经／注分层（只对有注文的书建行）
+--   素问的注文层未入库，故此表在 neijing_ss.db 为空；
+--   太素注占 72.9%，text_raw 存全文、本表存分层，两者字数须对得上。
+-- ------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS passage_layer (
+  passage_id      TEXT NOT NULL REFERENCES passage(passage_id),
+  witness_id      TEXT NOT NULL REFERENCES witness(witness_id),
+  layer           TEXT NOT NULL CHECK (layer IN ('jing','note')),
+  text            TEXT,
+  chars           INTEGER,
+  PRIMARY KEY (passage_id, witness_id, layer)
+);
+
+-- ------------------------------------------------------------
 -- 4. passage —— 骨架条（坐标单元）
 -- ------------------------------------------------------------
 CREATE TABLE IF NOT EXISTS passage (

@@ -1,6 +1,6 @@
 {
  "builder": "tools/build_index.py v1.0",
- "generated": "2026-11-23T18:10:21+08:00",
+ "generated": "2026-11-25T14:02:46+08:00",
  "packages": {
   "suwen": {
    "name": "素问",
@@ -33,17 +33,17 @@
    "版本": 0,
    "注文": 1420,
    "异文条": 0,
-   "sha256": "993b9fbfcf9bc278b119cd3e862a0107136814ab43c38e7aa9682f491efef4cc",
+   "sha256": "e198e28d58af434e1c506c9169ce1b8364b6cd0be6388f5a4ba03c20ef8bba46",
    "file": "data/taisu.json",
-   "file_sha256": "84c22a07ed5bdbe17d04dfd2d6b80f204fa51176ac255f07803d5b66077230a8",
-   "file_bytes": 1467027
+   "file_sha256": "0681a9514db3affdc4af9efeec39c9a00e5b5ab1a3be91c839e119c28b2d929c",
+   "file_bytes": 1467436
   },
   "zones": {
    "name": "三区合并",
-   "sha256": "0858b333a7351b6e713737f43ea21e255cd9d4492e972e0c23edefc8b480ba44",
+   "sha256": "c55ddd6c8185169dd0f75fb658d9d4272f07a9ff7df8f8104e23276950e9d658",
    "file": "data/zones.json",
-   "file_sha256": "8efb8d8700b2ff79538f0fa523282a919b97328dc3286d1113663cd7ed74f8d3",
-   "file_bytes": 4171718
+   "file_sha256": "b26f70a2dab4e8c07ad3faccc0c1e9cd262c284c71ff21752ce61babc2aa81be",
+   "file_bytes": 4172127
   }
  }
 }
