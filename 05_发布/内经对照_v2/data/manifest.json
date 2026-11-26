@@ -1,6 +1,6 @@
 {
  "builder": "tools/build_index.py v1.0",
- "generated": "2026-11-25T14:02:46+08:00",
+ "generated": "2026-11-27T00:45:49+08:00",
  "packages": {
   "suwen": {
    "name": "素问",
@@ -9,10 +9,10 @@
    "版本": 2,
    "注文": 0,
    "异文条": 1275,
-   "sha256": "fb49935cc601de1bc3a991c74c681adc8c73ded6f817ce1ac48276480794518b",
+   "sha256": "91310447a1189fe541bf711b12f34fc978d4cf082d70573a38422877b8c61e8c",
    "file": "data/suwen.json",
-   "file_sha256": "9d37239ae5fd7e9c289ff6602589a225d421286ce11c5bd603e9168a5df62cc4",
-   "file_bytes": 2082760
+   "file_sha256": "dbc122f942294bf66d5ff02ee2121f433dc9df6ce61a5243e5da8bb2e1400cd7",
+   "file_bytes": 2467817
   },
   "lingshu": {
    "name": "灵枢",
@@ -21,10 +21,10 @@
    "版本": 3,
    "注文": 0,
    "异文条": 0,
-   "sha256": "05fd4c51e3f7955e497581ee6bc290cace1974ae031ce1d808bc216e33186fd7",
+   "sha256": "149ae37bb7410a5d54abe0aae88721d41fafb36af4b7839fefef7aea43147fbe",
    "file": "data/lingshu.json",
-   "file_sha256": "7ab79cb313967f33aef40fe1094bdfec6055b0195705eb09813b98853ca5896f",
-   "file_bytes": 621620
+   "file_sha256": "4e9578a354485a9e4e24b33f688345b0cc4b616a69b71e383c3f9baba0e6dfd5",
+   "file_bytes": 621636
   },
   "taisu": {
    "name": "太素",
@@ -33,17 +33,17 @@
    "版本": 0,
    "注文": 1420,
    "异文条": 0,
-   "sha256": "e198e28d58af434e1c506c9169ce1b8364b6cd0be6388f5a4ba03c20ef8bba46",
+   "sha256": "0722ef7e017a0226051c5107feda74830ac8bdf5ea3a3ce18c7b9218f6f30124",
    "file": "data/taisu.json",
-   "file_sha256": "0681a9514db3affdc4af9efeec39c9a00e5b5ab1a3be91c839e119c28b2d929c",
-   "file_bytes": 1467436
+   "file_sha256": "2abed78991054f99f953ad26fbca25e5fe13fc1860fc40d7d17206aff7486dba",
+   "file_bytes": 1467452
   },
   "zones": {
    "name": "三区合并",
-   "sha256": "c55ddd6c8185169dd0f75fb658d9d4272f07a9ff7df8f8104e23276950e9d658",
+   "sha256": "a7d9f9def8239be4bc917b753e19d52499025667d46237ab0867d8ff529e6070",
    "file": "data/zones.json",
-   "file_sha256": "b26f70a2dab4e8c07ad3faccc0c1e9cd262c284c71ff21752ce61babc2aa81be",
-   "file_bytes": 4172127
+   "file_sha256": "a5dcb198eb11aef284478de8527a0cda2ba6087c6114392b3fde46d0c080398a",
+   "file_bytes": 4557216
   }
  }
 }

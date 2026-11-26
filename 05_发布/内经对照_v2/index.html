@@ -691,15 +691,15 @@ function buildAbout(){
   </div></div>`;
 
   if ((D.cits||[]).length){
-    h += `<div class="card"><div class="ch"><span class="vn">引文数为什么是三个数</span></div>
+    h += `<div class="card"><div class="ch"><span class="vn">引文数已归一（2026-11-27）</span></div>
     <div class="cb2" style="font-size:14px;line-height:1.9">
-    同一批新校正引文，项目里有三个数并存，<b>至今未归一</b>：<br>
-    · <b>551</b> —— 本页所显示，只收能归类到具体被引之书者（旧交付件口径）<br>
-    · <b>785</b> —— 主库 <code>citation</code> 表现行行数<br>
-    · <b>1539</b> —— P8 包全量重扫结果，含 754 条新增，因 <code>claim_type</code>
-      有 5 个值不落主库 CHECK 枚举，<b>尚未回写</b><br>
-    三者不是「漏扫」，是「口径未统一」。本页不擅自挑一个当准，只标出来。
-    要问差异明细，见 <code>03_任务流/10_派发/MUSE_M2_SS_20261114_r1_LIGHT.zip</code>。
+    同一批新校正引文，原先把三个数并存：<b>551</b>（旧交付件只收能归类的）、
+    <b>785</b>（主库行数）、<b>1539</b>（P8 全量重扫）。<br>
+    <b>现在统一为 1,539。</b>那 754 条当初装不进去，是因为 <code>claim_type</code>
+    的 CHECK 只收 7 个枚举值，P8 有 5 个值不在里面；映射签完后已回写主库，
+    本页引文直接读主库，<b>不再是第三份数据</b>。<br>
+    其中 630 条归入「其他：新校正（未名本）」与「其他：素問篇名」两组——原口径把它们滤掉了，
+    现在保留并单列，宁可多列也不丢。
     </div></div>`;
   }
   h += `<div class="card"><div class="ch"><span class="vn">口径与不做什么</span></div>

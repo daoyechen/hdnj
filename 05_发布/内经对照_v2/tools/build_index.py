@@ -364,6 +364,10 @@ FN = {"SS": "suwen", "LS": "lingshu", "TS": "taisu"}
 
 def build(zones):
     os.makedirs(DATA, exist_ok=True)
+    # 站点模板用 data.name 显示「当前区」，但 name 只在 zone 顶层，补一份进 data
+    for _z in zones:
+        if isinstance(_z.get("data"), dict):
+            _z["data"]["name"] = _z.get("name", "")
     for z in zones:
         k = FN[z["id"]]
         json.dump(z["data"], open(os.path.join(DATA, k + ".json"), "w", encoding="utf-8"),
