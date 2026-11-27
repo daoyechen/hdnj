@@ -102,6 +102,14 @@ main{flex:1;overflow-y:auto;padding:0 0 60px}
 .base .ch{background:#f3e6d2}
 .base .ch .vn{color:var(--zhu)}
 .base .cb2{background:#fdfaf3}
+/* 「此版无」折叠卡：只留一行，点开看依据 */
+.card.cnone{background:#fbf8f1}
+.card.cnone .ch{padding-top:6px;padding-bottom:6px}
+.card .ch-fold{cursor:pointer;user-select:none}
+.card .ch-fold:hover{background:#efe5d0}
+.card .ch-fold:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.card .ch-fold .fold-hint{font-family:var(--sans);font-size:10.5px;color:var(--ink3);
+  margin-left:auto;white-space:nowrap}
 mark{background:var(--mark);color:#6b3d05;padding:.5px 1px;border-radius:2px;
   box-shadow:0 1px 0 #d9a441 inset;font-weight:600}
 .pg{font-family:var(--sans);font-size:10.5px;color:var(--ink3)}
@@ -501,20 +509,24 @@ function select(n){
     <span class="pg">${esc(it.pian||'')}${it.id?' · '+esc(it.id):''}</span></div>
     <div class="cb2">${mk(it.s || (it.no?'（本段仅存注文，无经文）':'（本段为空）'))}</div>
     ${it.head?'<div class="evid">本条内容即篇题行，底本于此只存篇题，无独立正文</div>':''}</div>`;
-  const cards = [];
+  /* 卡片三组：有文本 → 注文 → 此版无。此版无只留一行，点开看依据，且一律排到最后。 */
+  const have = [], notesC = [], none = [];
   const versHaveText = anyText();
   if (versHaveText){
     for (const v of VERS){
       const c = (it.v||{})[v];
       if (!c) continue;
       if (c.ok){
-        cards.push(`<div class="card"><div class="ch"><span class="vn">${esc(v)}</span>
+        have.push(`<div class="card"><div class="ch"><span class="vn">${esc(v)}</span>
           <span class="tag ${CF[c.cf]||'t-hi'}">${esc(c.cf||'')}</span></div>
           <div class="cb2">${mk(c.d||c.t||'')}</div></div>`);
       } else {
-        cards.push(`<div class="card"><div class="ch"><span class="vn" style="color:var(--ink3)">${esc(v)}</span>
-          <span class="tag t-none">此版无</span></div>
-          <div class="cb2" style="color:var(--ink3);font-size:13.5px">${esc(c.rs||'')}
+        none.push(`<div class="card cnone"><div class="ch ch-fold" role="button" tabindex="0"
+          aria-expanded="false" title="点开看依据">
+          <span class="vn" style="color:var(--ink3)">${esc(v)}</span>
+          <span class="tag t-none">此版无</span>
+          <span class="pg fold-hint">看依据 ▾</span></div>
+          <div class="cb2 foldb" style="display:none;color:var(--ink3);font-size:13.5px">${esc(c.rs||'')}
           <div class="evid">依据：${esc(c.ev||'')}</div></div></div>`);
       }
     }
@@ -522,10 +534,11 @@ function select(n){
   const nts = (D.notes||{})[String(it.n)];
   if (nts) for (const vn of Object.keys(nts)){
     const ps = String(nts[vn]).split('\n').filter(x=>x.trim());
-    cards.push(`<div class="card" style="border-left:3px solid var(--gold)">
+    notesC.push(`<div class="card" style="border-left:3px solid var(--gold)">
       <div class="ch"><span class="vn">${esc(vn)}</span><span class="pg">${ps.length} 段</span></div>
       <div class="cb2" style="font-size:13.5px;line-height:1.85">${ps.map(esc).join('<br>')}</div></div>`);
   }
+  const cards = have.concat(notesC, none);
   if (mode === 'pin' && cards.length){
     pane.innerHTML = `<div class="pinsplit"><div class="pinleft">${base}</div>
       <div class="pinright"><div class="pinhint">↑ 左为${esc(BASE())}，右侧上下滑动（${cards.length} 卡）</div>
@@ -1038,6 +1051,21 @@ document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
   if (curTab === 'zhu') renderZhu();
   document.querySelector('main').scrollTop = 0;
   syncDnav();
+});
+/* 「此版无」折叠：点卡头展开/收起依据 */
+$('#detail').addEventListener('click', e => {
+  const h = e.target.closest('.ch-fold'); if (!h) return;
+  const b = h.parentElement.querySelector('.foldb'); if (!b) return;
+  const open = b.style.display === 'none';
+  b.style.display = open ? '' : 'none';
+  h.setAttribute('aria-expanded', open ? 'true' : 'false');
+  const hint = h.querySelector('.fold-hint');
+  if (hint) hint.textContent = open ? '收起 ▴' : '看依据 ▾';
+});
+$('#detail').addEventListener('keydown', e => {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  const h = e.target.closest('.ch-fold'); if (!h) return;
+  e.preventDefault(); h.click();
 });
 $('#menu').onclick = () => drawer(!$('#side').classList.contains('open'));
 $('#mask').onclick = () => drawer(false);
