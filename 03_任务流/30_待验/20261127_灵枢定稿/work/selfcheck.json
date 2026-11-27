@@ -1,0 +1,48 @@
+{
+ "verdict": "PASS",
+ "gates": [
+  {
+   "gate": "G1 篇数 81",
+   "pass": true,
+   "detail": "篇数 81"
+  },
+  {
+   "gate": "G2 篇题唯一",
+   "pass": true,
+   "detail": "重复 0"
+  },
+  {
+   "gate": "G3 偏移单调",
+   "pass": true,
+   "detail": "units=81"
+  },
+  {
+   "gate": "G4 段落行 ≥800",
+   "pass": true,
+   "detail": "rows=896"
+  },
+  {
+   "gate": "G5 经文层零括号",
+   "pass": true,
+   "detail": "bad=0 []"
+  },
+  {
+   "gate": "G6 字数守恒",
+   "pass": true,
+   "detail": "units=64294 emit=64122 差=0.0027"
+  },
+  {
+   "gate": "G7 passage_id 唯一",
+   "pass": true,
+   "detail": "rows=896 unique=896"
+  }
+ ],
+ "counts": {
+  "units": 81,
+  "passages": 896,
+  "gaps": 0,
+  "paren_pending": 0,
+  "jing_chars": 63872,
+  "yinshi_chars": 250
+ }
+}

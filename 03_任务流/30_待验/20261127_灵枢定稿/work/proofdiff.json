@@ -1,0 +1,8 @@
+{
+ "draft_chars": 66953,
+ "final_chars": 64480,
+ "jaccard": 0.5631,
+ "rewrite_rate": 0.2545,
+ "verdict": "OK",
+ "note": "改写率正常"
+}
