@@ -1,18 +1,18 @@
 {
  "builder": "tools/build_index.py v1.0",
- "generated": "2026-11-27T00:45:49+08:00",
+ "generated": "2026-11-27T14:20:54+08:00",
  "packages": {
   "suwen": {
    "name": "素问",
    "条数": 1930,
    "篇章": 81,
    "版本": 2,
-   "注文": 0,
+   "注文": 1587,
    "异文条": 1275,
-   "sha256": "91310447a1189fe541bf711b12f34fc978d4cf082d70573a38422877b8c61e8c",
+   "sha256": "d6e99a62a5324eba7fe10228dabc526eacd2ebfae64350b193e331f5e85d656a",
    "file": "data/suwen.json",
-   "file_sha256": "dbc122f942294bf66d5ff02ee2121f433dc9df6ce61a5243e5da8bb2e1400cd7",
-   "file_bytes": 2467817
+   "file_sha256": "9da0e867dee18777cf69694ed74a7bef8e08fda5387a20067ca84d94e22199c3",
+   "file_bytes": 3322211
   },
   "lingshu": {
    "name": "灵枢",
@@ -21,10 +21,10 @@
    "版本": 3,
    "注文": 0,
    "异文条": 0,
-   "sha256": "149ae37bb7410a5d54abe0aae88721d41fafb36af4b7839fefef7aea43147fbe",
+   "sha256": "4a468922674256214211852703d84b71a1168ac40dfe978a10933356421e2c04",
    "file": "data/lingshu.json",
-   "file_sha256": "4e9578a354485a9e4e24b33f688345b0cc4b616a69b71e383c3f9baba0e6dfd5",
-   "file_bytes": 621636
+   "file_sha256": "ddc61c13c3e8d0d7a961260741fbbf8d80fdb437bf90e641b8996df706c6e67e",
+   "file_bytes": 622045
   },
   "taisu": {
    "name": "太素",
@@ -40,10 +40,10 @@
   },
   "zones": {
    "name": "三区合并",
-   "sha256": "a7d9f9def8239be4bc917b753e19d52499025667d46237ab0867d8ff529e6070",
+   "sha256": "170f13a6d537434549d4a8f24e7d5b687330ad260156c4a571a2eafe729ed687",
    "file": "data/zones.json",
-   "file_sha256": "a5dcb198eb11aef284478de8527a0cda2ba6087c6114392b3fde46d0c080398a",
-   "file_bytes": 4557216
+   "file_sha256": "6bdd7607b29af4d799c106b5a301a7be6ac4a8ef79759a94d89e22a7a2acfd1d",
+   "file_bytes": 5412019
   }
  }
 }

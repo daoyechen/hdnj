@@ -140,6 +140,18 @@ def build_suwen():
     except Exception:
         pass
 
+    # 注文层：passage_layer note（王冰注 + 新校正），2026-11-27 入库，5,974 段按条拼成 1,466 条
+    notes = {}
+    try:
+        nt = q("select passage_id, text from passage_layer where layer='note' and witness_id='SS-LINYI-SJM'",
+               "neijing_ss.db")
+        ntm = {r["passage_id"]: r["text"] for r in nt}
+        for it in items:
+            if it["id"] in ntm:
+                notes[str(it["n"])] = {"王冰注 · 新校正": ntm[it["id"]]}
+    except Exception:
+        notes = {}
+
     vers = ["W2 白文本", "W3 遗篇"]
     stats = {}
     for v in vers:
@@ -154,7 +166,7 @@ def build_suwen():
             "vers": vers,
             "baseLabel": "W1 王冰注本（林亿校本转录）",
             "items": items,
-            "notes": {},
+            "notes": notes,
             "chapters": [{"id": c["id"], "no": c["no"], "t": c["t"], "vol": c.get("vol"), "st": c.get("st")}
                          for c in d["chs"] if c["w"] == "素问"],
             "cm": d.get("cm", {}),
