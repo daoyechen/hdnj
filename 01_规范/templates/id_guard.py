@@ -4,7 +4,7 @@
 
 用法:
     python3 scripts/id_guard.py <db路径> <前缀>      # 前缀如 LS- / TS-
-    python3 scripts/id_guard.py state/neijing_ls.db LS-
+    python3 scripts/id_guard.py state/neijing.db LS-
 
 退出码: 0 全通过 / 1 发现越界 / 2 用法错误
 规则见包内 merge_spec.md §1、§7。

@@ -75,8 +75,10 @@ def load_txt(p):
     raise RuntimeError("编码无法识别：" + p)
 
 
-def q(sql, db="neijing_ss.db"):
-    con = sqlite3.connect(os.path.join(DB, db))
+def q(sql, db=None):
+    # 2026-11-27 三库已合并为 neijing.db。db 参数保留兼容，一律连合库；
+    # 合库后 chapter / review_queue 是跨书的，查询必须自带 work 或 id 前缀过滤。
+    con = sqlite3.connect(os.path.join(DB, "neijing.db"))
     con.row_factory = sqlite3.Row
     try:
         return [dict(r) for r in con.execute(sql)]
@@ -131,7 +133,7 @@ def build_suwen():
         })
     # W3 正文回填（遗篇二篇逐条）
     try:
-        w3 = q("select passage_id, text_raw from passage_text where witness_id='SS-YIPIAN-SJM'", "neijing_ss.db")
+        w3 = q("select passage_id, text_raw from passage_text where witness_id='SS-YIPIAN-SJM'")
         w3m = {r["passage_id"]: r["text_raw"] for r in w3}
         for it in items:
             if it["id"] in w3m:
@@ -143,8 +145,7 @@ def build_suwen():
     # 注文层：passage_layer note（王冰注 + 新校正），2026-11-27 入库，5,974 段按条拼成 1,466 条
     notes = {}
     try:
-        nt = q("select passage_id, text from passage_layer where layer='note' and witness_id='SS-LINYI-SJM'",
-               "neijing_ss.db")
+        nt = q("select passage_id, text from passage_layer where layer='note' and witness_id='SS-LINYI-SJM'")
         ntm = {r["passage_id"]: r["text"] for r in nt}
         for it in items:
             if it["id"] in ntm:
@@ -191,64 +192,56 @@ def build_suwen():
 
 # ───────────────────────── 灵枢 ─────────────────────────
 def build_lingshu():
-    lines = [l.strip() for l in load_txt(B2).splitlines() if l.strip()]
-    first = lines.index("九针十二原第一法天") if "九针十二原第一法天" in lines else 100
-    start = first
-    chapters = q("select chapter_id, canonical_no, title_norm from chapter order by canonical_no",
-                 "neijing_ls.db")
-    # 篇题行：名 + 第X + 至多 3 字的小注（如「九针十二原第一法天」）
-    ttl_re = re.compile(r"^([\u4e00-\u9fa5]{2,7})第([一二三四五六七八九十百]+)(.{0,3})$")
-    marks = [(i, lines[i]) for i in range(start, len(lines))
-             if ttl_re.match(lines[i]) and len(lines[i]) <= 12]
-    # 目录（用于核对缺篇）
-    toc = [l for l in lines[4:start] if ttl_re.match(l) and len(l) <= 12]
+    """正文与音释一律读合库（2026-11-27 起），不再读待验区 B2 白文本。
+    B2 是简体带标点的未验收件，与入库定稿（繁体无标点）不是同一份。"""
+    chapters = q("select chapter_id, canonical_no, title_norm, stratum from chapter "
+                 "where work='灵枢' order by canonical_no")
+    chmap = {c["chapter_id"]: c for c in chapters}
+    rows = q("""select p.passage_id, p.chapter_id, p.seq, t.text_raw
+                from passage p join passage_text t on t.passage_id=p.passage_id
+                where t.witness_id='LS-JIAJING-TXT' order by p.chapter_id, p.seq""")
+    nts = q("select passage_id, text from passage_layer "
+            "where witness_id='LS-JIAJING-TXT' and layer='note'")
+    ntm = {r["passage_id"]: r["text"] for r in nts}
 
-    items, chap_list = [], []
-    for k, (li, ttl) in enumerate(marks):
-        nxt = marks[k + 1][0] if k + 1 < len(marks) else len(lines)
-        body = [l for l in lines[li + 1:nxt] if l]
-        name = ttl_re.match(ttl).group(1)
-        ch = chapters[k] if k < len(chapters) else {"chapter_id": "LS-%03d" % (k + 1),
-                                                    "canonical_no": k + 1, "title_norm": name}
-        chap_list.append({"id": ch["chapter_id"], "no": ch["canonical_no"],
-                          "t": ch["title_norm"], "vol": None, "st": "jing",
-                          "title_witness": ttl, "paras": len(body)})
-        for j, para in enumerate(body, 1):
-            items.append({
-                "n": len(items) + 1, "id": "%s-%03d" % (ch["chapter_id"], j),
-                "ch": ch["chapter_id"], "sq": j,
-                "pian": ch["title_norm"], "s": para, "v": {}, "nb": 0,
-            })
-    # 缺篇：目录有、正文篇题行没有
-    got = {re.match(r"^(.+?)第", m[1]).group(1) for m in marks}
-    gaps = [{"t": re.match(r"^(.+?)第", t).group(1), "toc": t,
-             "reason": "该篇篇题在转录件正文中未独立成行，无法机械定位边界；其段落已并入前一单元"}
-            for t in toc if re.match(r"^(.+?)第", t).group(1) not in got]
+    items, chap_list, notes = [], [], {}
+    cnt = {}
+    for r in rows:
+        cnt[r["chapter_id"]] = cnt.get(r["chapter_id"], 0) + 1
+    for c in chapters:
+        chap_list.append({"id": c["chapter_id"], "no": c["canonical_no"], "t": c["title_norm"],
+                          "vol": None, "st": c.get("stratum") or "jing", "paras": cnt.get(c["chapter_id"], 0)})
+    for r in rows:
+        ch = chmap.get(r["chapter_id"], {})
+        n = len(items) + 1
+        items.append({"n": n, "id": r["passage_id"], "ch": r["chapter_id"], "sq": r["seq"],
+                      "pian": ch.get("title_norm", ""), "s": r["text_raw"] or "", "v": {}, "nb": 0})
+        if r["passage_id"] in ntm:
+            notes[str(n)] = {"音释（行间小字，明嘉靖本）": ntm[r["passage_id"]]}
 
     fac = [
-        ("明刊二十四卷（丹波元堅舊藏）", "影印在库（464 MB），未转录"),
-        ("明嘉靖十二卷（史崧校释）", "影印在库（122 MB），未转录"),
-        ("灵枢电子本（書簡目）", "库内登记 3 行见证，正文未入库"),
+        ("明刊二十四卷（丹波元堅舊藏）", "影印在 NAS 01_原刻影印/灵枢（464 MB）"),
+        ("明嘉靖十二卷（史崧校释）", "本区底本；影印在 NAS（122 MB）"),
+        ("灵枢电子本（書簡目）", "库内登记，正文未采用"),
     ]
     for it in items:
-        it["v"] = {nm: {"ok": 0, "rs": "无转录文本", "ev": ev} for nm, ev in fac}
+        it["v"] = {nm: {"ok": 0, "rs": "未转录", "ev": ev} for nm, ev in fac}
     return {
-        "id": "LS", "name": "灵枢", "title": "《灵枢》正文与篇级",
-        "sub": f"{len(chap_list)} / 81 篇 × {len(items)} 段",
+        "id": "LS", "name": "灵枢", "title": "《灵枢》正文与音释",
+        "sub": f"{len(chap_list)} 篇 × {len(items)} 段",
         "data": {
             "vers": [nm for nm, _ in fac],
-            "baseLabel": "灵枢白文本（待验区 B2，未验收）",
-            "items": items, "notes": {}, "chapters": chap_list,
+            "baseLabel": "明嘉靖十二卷（史崧校释）转录定稿",
+            "items": items, "notes": notes, "chapters": chap_list,
             "cm": {}, "cits": [], "tv": [], "vols": [], "tp": [], "cov": [],
-            "review": q("select * from review_queue", "neijing_ls.db"),
+            "review": q("select * from review_queue where ref_id like 'LS-%' or witness_id like 'LS-%'"),
             "stats": {nm: {"hit": 0, "diff": 0, "miss": len(items)} for nm, _ in fac},
-            "expect": len(items), "diffItems": 0, "gaps": gaps,
+            "expect": len(items), "diffItems": 0, "gaps": [],
             "skel": {"id": "lingshu", "名称": "灵枢 81 篇", "编号空间": "LS",
-                     "条数": len(items), "分层": True, "子层": "段落（原书分段）"},
-            "caveat": "本区只有一版正文（B2 白文本，来源待验区，未经验收）。"
-                      "三个影印见证在库但未转录，故不构成多版对照。"
-                      f"目录 81 篇中 {len(gaps)} 篇的篇题在转录件里未独立成行，"
-                      "无法机械定位，已在「篇级」页单列。",
+                     "条数": len(items), "分层": True, "子层": "段落（发言轮次）"},
+            "caveat": "本区只有一版正文（明嘉靖十二卷转录，2026-11-27 入库，未与影印逐字核）。"
+                      "音释 57 条 / 250 字，判「部分」——p043/p076/p108 等小注存疑。"
+                      "三份影印在库但未转录，故不构成多版对照。",
         },
     }
 
@@ -278,33 +271,37 @@ def split_note(s, depth):
 
 
 def build_taisu():
-    """太素取自 M1 包（m1-ts-20261114）主场参考跑：经注分离已过 7 道门禁，
-    不在本工具里另写一套口径，直接读其 passage_text.csv。"""
+    """经文与注文一律读合库（2026-11-27 起），不再读 M1 包的 csv。"""
     import csv
     import io
-    rows = list(csv.DictReader(io.open(TAISU_PT, encoding="utf-8-sig")))
-    chapters = q("select chapter_id, canonical_no, title_norm from chapter order by canonical_no",
-                 "neijing_ts.db")
+    chapters = q("select chapter_id, canonical_no, title_norm from chapter "
+                 "where work='太素' order by canonical_no")
     chname = {c["chapter_id"]: c["title_norm"] for c in chapters}
     chno = {c["chapter_id"]: c["canonical_no"] for c in chapters}
-    chap_list, items, notes = [], [], {}
-    seen = set()
+    rows = q("""select p.passage_id, p.chapter_id, p.seq
+                from passage p join chapter c on c.chapter_id = p.chapter_id
+                where c.work='太素' order by p.chapter_id, p.seq""")
+    lay = q("select passage_id, layer, text from passage_layer where witness_id='TS-XYP-TXT'")
+    jing = {r["passage_id"]: r["text"] for r in lay if r["layer"] == "jing"}
+    nte = {r["passage_id"]: r["text"] for r in lay if r["layer"] == "note"}
+
+    chap_list, items, notes, seen = [], [], {}, set()
     for r in rows:
         chid = r["chapter_id"]
+        j = (jing.get(r["passage_id"]) or "").strip()
+        nt = (nte.get(r["passage_id"]) or "").strip()
+        if not (j or nt):
+            continue
         if chid not in seen:
             seen.add(chid)
-            chap_list.append({"id": chid, "no": chno.get(chid),
-                              "t": chname.get(chid, ""), "vol": None, "st": "other"})
-        jing = (r["text_jing"] or "").strip()
-        note = (r["text_note"] or "").strip()
-        if not (jing or note):
-            continue
+            chap_list.append({"id": chid, "no": chno.get(chid), "t": chname.get(chid, ""),
+                              "vol": None, "st": "other"})
         n = len(items) + 1
-        items.append({"n": n, "id": r["passage_id"], "ch": chid, "sq": int(r["seq"]),
-                      "pian": chname.get(chid, ""), "s": jing, "v": {}, "nb": 0,
-                      "no": 1 if r["note_only"] == "1" else 0})
-        if note:
-            notes[str(n)] = {"杨上善注 · 萧延平按": note}
+        items.append({"n": n, "id": r["passage_id"], "ch": chid, "sq": r["seq"],
+                      "pian": chname.get(chid, ""), "s": j, "v": {}, "nb": 0,
+                      "no": 1 if not j else 0})
+        if nt:
+            notes[str(n)] = {"杨上善注 · 萧延平按": nt}
     tp = []
     pp = os.path.join(ROOT, "04_数据", "raw_tables", "P9_parallel_passages.csv")
     if os.path.exists(pp):
@@ -315,14 +312,14 @@ def build_taisu():
         "sub": f"{len(chap_list)} 单元 × {len(items)} 段",
         "data": {
             "vers": [],
-            "baseLabel": "经文层（B1 萧延平校本，待验区；经注分离见 M1 包）",
+            "baseLabel": "经文层（萧延平校本，2026-11-25 入库）",
             "items": items, "notes": notes, "chapters": chap_list,
             "cm": {}, "cits": [], "tv": [], "vols": [], "tp": tp, "cov": [],
-            "review": q("select * from review_queue", "neijing_ts.db"),
+            "review": q("select * from review_queue where ref_id like 'TS-%' or witness_id like 'TS-%'"),
             "stats": {}, "expect": len(items), "diffItems": 0, "gaps": [],
             "skel": {"id": "taisu", "名称": "太素 30 卷 180 子目", "编号空间": "TS",
                      "条数": len(items), "分层": True, "子层": "段落（转录件分段）"},
-            "caveat": "本区只有一版正文，且来自待验区文本（未验收）。对照轴不是版本，"
+            "caveat": "本区只有一版正文（萧延平校本转录，未与影印逐字核）。对照轴不是版本，"
                       "而是经文层与注文层；另有与素问的高置信同文段可查。"
                       "注文 295,990 字 vs 经文 110,129 字 —— 太素本就是注本体。",
         },
