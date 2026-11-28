@@ -900,6 +900,24 @@
     "witness": "",
     "evidence": "非版本；非版本"
    }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/梅花版古籍丛书 黄帝内经素问（604页扫描本）.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/梅花版古籍丛书 黄帝内经素问（604页扫描本）.pdf",
+   "name": "梅花版古籍丛书 黄帝内经素问（604页扫描本）.pdf",
+   "size": 22894006,
+   "md5": "9b07ac7aafa8c1a16d91519003afd3b8",
+   "sha256": "643f8096755103782f5681a4cf270e0518e003a6dd01b5ab429c0bcaeb625aba",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "—",
+    "edition": "顾从德本排印点校本（梅花版，人卫 1963）——604 页扫描批次",
+    "witness": "",
+    "evidence": "排印点校；604 页 / 391×590pt；与库内 605 页本同名异件（sha256 6214a53c…），2026-11-28 自本机 C2 补入 NAS，读回哈希一致"
+   }
   }
  ],
  "processing_records": [],
