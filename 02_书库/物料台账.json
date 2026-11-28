@@ -920,114 +920,6 @@
    }
   },
   {
-   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第01册.pdf",
-   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第01册.pdf",
-   "name": "第01册.pdf",
-   "size": 24763282,
-   "md5": "ca68f61007fdb3acbd7da988f7a27c19",
-   "sha256": "444d53886bd558fd6108708e65ed6257deb4ec77179406afee2d7b4d3a47b366",
-   "storage": "nas",
-   "nas_verified": true,
-   "independent_evidence": false,
-   "active_tasks": [],
-   "identity": {
-    "work": "素问",
-    "edition": "素问 十二卷本（日本国立公文书馆藏，M20160914 影像）第 1 册",
-    "witness": "",
-    "evidence": "卷目页作十二卷编次（上古天真論一…五藏別論十一）；水印「國立公文書館」；JBIG2 编码，CoreGraphics 不能渲染，用 gs 转码可读；题衔未逐叶核"
-   }
-  },
-  {
-   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第02册.pdf",
-   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第02册.pdf",
-   "name": "第02册.pdf",
-   "size": 21788113,
-   "md5": "94a4494ff402b6dcb9601d447d68da0c",
-   "sha256": "266e04d1b090c0a1d1cb004541dc899a9307dc5af183364be5cfb59b348e6a97",
-   "storage": "nas",
-   "nas_verified": true,
-   "independent_evidence": false,
-   "active_tasks": [],
-   "identity": {
-    "work": "素问",
-    "edition": "素问 十二卷本（内阁文库藏）第 2 册",
-    "witness": "",
-    "evidence": "同第 1 册；册次按 M20160914 影像编号排序，未核册内起讫"
-   }
-  },
-  {
-   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第03册.pdf",
-   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第03册.pdf",
-   "name": "第03册.pdf",
-   "size": 18735698,
-   "md5": "338977da3513631f643af092215ec0f8",
-   "sha256": "b918afdb89340d0e0a6cc613bb6f37aaca88141afba3e42e63ade97788f29827",
-   "storage": "nas",
-   "nas_verified": true,
-   "independent_evidence": false,
-   "active_tasks": [],
-   "identity": {
-    "work": "素问",
-    "edition": "素问 十二卷本（内阁文库藏）第 3 册",
-    "witness": "",
-    "evidence": "同第 1 册"
-   }
-  },
-  {
-   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第04册.pdf",
-   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第04册.pdf",
-   "name": "第04册.pdf",
-   "size": 19814155,
-   "md5": "ce17a4b3983f563e577661f2afacf1d4",
-   "sha256": "310d18cac1c341b2eab3adef433bf8e4928f79335a645593b079ea6df6ac7d95",
-   "storage": "nas",
-   "nas_verified": true,
-   "independent_evidence": false,
-   "active_tasks": [],
-   "identity": {
-    "work": "素问",
-    "edition": "素问 十二卷本（内阁文库藏）第 4 册",
-    "witness": "",
-    "evidence": "同第 1 册"
-   }
-  },
-  {
-   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第05册.pdf",
-   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第05册.pdf",
-   "name": "第05册.pdf",
-   "size": 13270713,
-   "md5": "8a13e1c3861503af6d52e6cb913f6fb4",
-   "sha256": "81c084c12d553a2ed0a9805e4a6bbd0e10017bde7e28b12a104bb137c44e9c36",
-   "storage": "nas",
-   "nas_verified": true,
-   "independent_evidence": false,
-   "active_tasks": [],
-   "identity": {
-    "work": "素问",
-    "edition": "素问 十二卷本（内阁文库藏）第 5 册",
-    "witness": "",
-    "evidence": "同第 1 册"
-   }
-  },
-  {
-   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第06册.pdf",
-   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第06册.pdf",
-   "name": "第06册.pdf",
-   "size": 19882728,
-   "md5": "92980361d44796f97be4872f98de2654",
-   "sha256": "0e226166444b2e5a6c2b6b10f6543123081c5e24ff79ef6e213cfc041d7027d0",
-   "storage": "nas",
-   "nas_verified": true,
-   "independent_evidence": false,
-   "active_tasks": [],
-   "identity": {
-    "work": "素问",
-    "edition": "素问 十二卷本（内阁文库藏）第 6 册",
-    "witness": "",
-    "evidence": "同第 1 册"
-   }
-  },
-  {
    "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/遗篇/黄帝内经素问遗篇.一册.元刻本.台北国图藏.pdf",
    "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/遗篇/黄帝内经素问遗篇.一册.元刻本.台北国图藏.pdf",
    "name": "黄帝内经素问遗篇.一册.元刻本.台北国图藏.pdf",
@@ -1097,6 +989,402 @@
     "edition": "顾从德本排印点校本（梅花版，人卫 1963）——1224×1845 高清扫描",
     "witness": "",
     "evidence": "与库内 605 页 595×841 本同书异扫描；本件分辨率高一倍，可作转录底本；两件并存，不互校"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第01册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第01册.pdf",
+   "name": "素问十二卷_内阁_第01册.pdf",
+   "size": 24763282,
+   "md5": "ca68f61007fdb3acbd7da988f7a27c19",
+   "sha256": "444d53886bd558fd6108708e65ed6257deb4ec77179406afee2d7b4d3a47b366",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（日本国立公文书馆藏，M20160914 影像）",
+    "witness": "",
+    "evidence": "卷目页作十二卷编次；水印「國立公文書館」；JBIG2 编码，CoreGraphics 渲染白页，须 gs 转码；题衔未逐叶核"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第02册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第02册.pdf",
+   "name": "素问十二卷_内阁_第02册.pdf",
+   "size": 21788113,
+   "md5": "94a4494ff402b6dcb9601d447d68da0c",
+   "sha256": "266e04d1b090c0a1d1cb004541dc899a9307dc5af183364be5cfb59b348e6a97",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（日本国立公文书馆藏，M20160914 影像）",
+    "witness": "",
+    "evidence": "卷目页作十二卷编次；水印「國立公文書館」；JBIG2 编码，CoreGraphics 渲染白页，须 gs 转码；题衔未逐叶核"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第03册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第03册.pdf",
+   "name": "素问十二卷_内阁_第03册.pdf",
+   "size": 18735698,
+   "md5": "338977da3513631f643af092215ec0f8",
+   "sha256": "b918afdb89340d0e0a6cc613bb6f37aaca88141afba3e42e63ade97788f29827",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（日本国立公文书馆藏，M20160914 影像）",
+    "witness": "",
+    "evidence": "卷目页作十二卷编次；水印「國立公文書館」；JBIG2 编码，CoreGraphics 渲染白页，须 gs 转码；题衔未逐叶核"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第04册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第04册.pdf",
+   "name": "素问十二卷_内阁_第04册.pdf",
+   "size": 19814155,
+   "md5": "ce17a4b3983f563e577661f2afacf1d4",
+   "sha256": "310d18cac1c341b2eab3adef433bf8e4928f79335a645593b079ea6df6ac7d95",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（日本国立公文书馆藏，M20160914 影像）",
+    "witness": "",
+    "evidence": "卷目页作十二卷编次；水印「國立公文書館」；JBIG2 编码，CoreGraphics 渲染白页，须 gs 转码；题衔未逐叶核"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第05册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第05册.pdf",
+   "name": "素问十二卷_内阁_第05册.pdf",
+   "size": 13270713,
+   "md5": "8a13e1c3861503af6d52e6cb913f6fb4",
+   "sha256": "81c084c12d553a2ed0a9805e4a6bbd0e10017bde7e28b12a104bb137c44e9c36",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（日本国立公文书馆藏，M20160914 影像）",
+    "witness": "",
+    "evidence": "卷目页作十二卷编次；水印「國立公文書館」；JBIG2 编码，CoreGraphics 渲染白页，须 gs 转码；题衔未逐叶核"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第06册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/素问十二卷_内阁_第06册.pdf",
+   "name": "素问十二卷_内阁_第06册.pdf",
+   "size": 19882728,
+   "md5": "92980361d44796f97be4872f98de2654",
+   "sha256": "0e226166444b2e5a6c2b6b10f6543123081c5e24ff79ef6e213cfc041d7027d0",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（日本国立公文书馆藏，M20160914 影像）",
+    "witness": "",
+    "evidence": "卷目页作十二卷编次；水印「國立公文書館」；JBIG2 编码，CoreGraphics 渲染白页，须 gs 转码；题衔未逐叶核"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第01册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第01册.pdf",
+   "name": "元读书堂_第01册.pdf",
+   "size": 12287397,
+   "md5": "eadaca29bf69a9f114ca961b9a61c46a",
+   "sha256": "29b0b4ec2916296e8b0913e3a7e3f40ded584207580c1d2054bdabf2b3e27999",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第02册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第02册.pdf",
+   "name": "元读书堂_第02册.pdf",
+   "size": 13794742,
+   "md5": "a8a3cd5d220be44accd075433f66e20e",
+   "sha256": "fbad47d99d4bde97eb7c704e062f450451b2eb3dca855568420b3b35a05682b6",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第03册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第03册.pdf",
+   "name": "元读书堂_第03册.pdf",
+   "size": 11782589,
+   "md5": "fed50376ebd3ab1b470707976a2ce44d",
+   "sha256": "d9b254db2cb12525a1c841cc6e94370a5d5932a409bc1f0630a83a031ada8570",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第04册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第04册.pdf",
+   "name": "元读书堂_第04册.pdf",
+   "size": 11648876,
+   "md5": "9343a2ec63fea5e0568f5e1d4830fb74",
+   "sha256": "f853ddf23a240c61894f2f96a58a32ac662d19f07463096faf001d2c23218a4d",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第05册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第05册.pdf",
+   "name": "元读书堂_第05册.pdf",
+   "size": 14130029,
+   "md5": "ddce4c14a667882e8d2e3912572e5f60",
+   "sha256": "adc4de658e6b814e2f8420ef0abc597392c19798eefe13aa93ae05bfe610b833",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第06册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第06册.pdf",
+   "name": "元读书堂_第06册.pdf",
+   "size": 11496363,
+   "md5": "f2c0bd73d7d0ffa2a875f506bbe204f7",
+   "sha256": "626ad097acb196ec9bb2d82dfdec4b4801353f4a4e918fa46070ba0f31aa4e68",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第07册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第07册.pdf",
+   "name": "元读书堂_第07册.pdf",
+   "size": 11739957,
+   "md5": "b8d271cc8fc9838ed2328966b48ec780",
+   "sha256": "3eea8a9251ff3a4b7cb06fc0805cb5752bc0a182a48162cb0e464a4569e6a072",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第08册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第08册.pdf",
+   "name": "元读书堂_第08册.pdf",
+   "size": 14092218,
+   "md5": "b422205cd25b44747a15510dc98b9011",
+   "sha256": "d9839f567843b876f9952c91c2874157f45a830f58de2ce832326d0dd4401762",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第09册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第09册.pdf",
+   "name": "元读书堂_第09册.pdf",
+   "size": 13657771,
+   "md5": "532106180629640bfcce96ecdeac9d40",
+   "sha256": "519bc35dd3e3a435396c1a1948d895579ae0fbe69302fd1bb1c6930b7ec2fa78",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第10册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第10册.pdf",
+   "name": "元读书堂_第10册.pdf",
+   "size": 11938532,
+   "md5": "05ddf3c07218e37b17274d1918640c60",
+   "sha256": "3a31dd01ef129e8124acd883ef2348991b40d64040fee99b649efb1e27238ebf",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第11册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第11册.pdf",
+   "name": "元读书堂_第11册.pdf",
+   "size": 15009199,
+   "md5": "214cee5408f9a00ebfdbda41cc9dfc98",
+   "sha256": "fae77b30f1b9bea6396bf54f307f223f383b0035c53134efdca805f1cb14caed",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第12册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第12册.pdf",
+   "name": "元读书堂_第12册.pdf",
+   "size": 15557471,
+   "md5": "85dd192ebfaae9480dfd23aba37d74b6",
+   "sha256": "68b6c8e7b65039652f39e37bba3dd182793a79535cae77c1f3d6d8fa132c9420",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第13册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第13册.pdf",
+   "name": "元读书堂_第13册.pdf",
+   "size": 14046944,
+   "md5": "c65773a59498bb14a8e589b4d082c0ed",
+   "sha256": "e10684329952ccaae08999c4ae9144e44610530dc534dea8cf51b7c8394c8d0d",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第14册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第14册.pdf",
+   "name": "元读书堂_第14册.pdf",
+   "size": 9125222,
+   "md5": "cb030d0bf51d29e0de95e06d24acb1a8",
+   "sha256": "d000c06587671e58dbcecb8545dd3ef6642e3fd7cb28e0a2b23cf61d38433dbb",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第15册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第15册.pdf",
+   "name": "元读书堂_第15册.pdf",
+   "size": 12268742,
+   "md5": "6c5ed08c7666e33152e03c4a28c48f39",
+   "sha256": "7c342fa23b87afa8918d18a0d3d026b294b0ac15fa5bfbeee587f58e38eaa863",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第16册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/元读书堂本_十六册/元读书堂_第16册.pdf",
+   "name": "元读书堂_第16册.pdf",
+   "size": 11279832,
+   "md5": "f5bbeea7e99ca5598d56f64684a7a8d1",
+   "sha256": "b49a9b672ff3d6f1351f5f918fa2d3b7c84cb59c81328d1bfd6dfdfa4f618b64",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "新刊黃帝內經素問 二十四卷 元读书堂刻本（国图藏 善本07499，16 册）",
+    "witness": "",
+    "evidence": "牌记「讀書堂刊」（第 1 册右叶，大字双边框）；卷端「新刊黃帝內經素問卷第一」；半叶十行、行十八字、小字双行、黑口双鱼尾、左右双边；国图数字古籍影像（善本 07499），经 Internet Archive / Wikimedia Commons 公有领域备份；16 册共 627 页"
    }
   }
  ],
