@@ -252,3 +252,23 @@ SELECT p.chapter_id,
 FROM passage p
 JOIN passage_text pt ON pt.passage_id = p.passage_id
 GROUP BY p.chapter_id, pt.witness_id;
+
+-- ------------------------------------------------------------
+-- 13. 行间小字位点（条级以下第一层）
+--     2026-11-28 起用于灵枢：一条经文内可出现多处小字，passage_layer 只能存连写态，
+--     本表按「一处一行」存，带影印页位。与 passage_layer 互不覆盖。
+-- ------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS passage_note_site (
+  passage_id    TEXT NOT NULL REFERENCES passage(passage_id),
+  witness_id    TEXT NOT NULL REFERENCES witness(witness_id),
+  site_no       INTEGER NOT NULL,              -- 条内第几处，1 起
+  anchor_before TEXT,                          -- 定位锚：该处前 10 字
+  anchor_after  TEXT,
+  text          TEXT NOT NULL,                 -- 该处小字（照录）
+  page          TEXT,                          -- 影印页位 p###r / p###l
+  note_kind     TEXT CHECK (note_kind IN ('直音','反切','义训','校记','未定')),
+  verdict       TEXT CHECK (verdict IN ('ok','filled','illegible','retype')),
+  evidence      TEXT,
+  source_pack   TEXT,
+  PRIMARY KEY (passage_id, witness_id, site_no)
+);

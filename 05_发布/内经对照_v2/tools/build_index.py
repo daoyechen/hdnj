@@ -203,6 +203,14 @@ def build_lingshu():
     nts = q("select passage_id, text from passage_layer "
             "where witness_id='LS-JIAJING-TXT' and layer='note'")
     ntm = {r["passage_id"]: r["text"] for r in nts}
+    # 2026-11-28 起行间小字有位点层（passage_note_site）：一条内多处，一处一行，带影印页位。
+    # passage_layer 的连写态（音低音低）不再直接展示——那是存储形态，不是阅读单位。
+    sites = q("select passage_id, site_no, text, page, note_kind, verdict, anchor_before "
+              "from passage_note_site where witness_id='LS-JIAJING-TXT' "
+              "order by passage_id, site_no")
+    site_by = {}
+    for s in sites:
+        site_by.setdefault(s["passage_id"], []).append(s)
 
     items, chap_list, notes = [], [], {}
     cnt = {}
@@ -216,7 +224,17 @@ def build_lingshu():
         n = len(items) + 1
         items.append({"n": n, "id": r["passage_id"], "ch": r["chapter_id"], "sq": r["seq"],
                       "pian": ch.get("title_norm", ""), "s": r["text_raw"] or "", "v": {}, "nb": 0})
-        if r["passage_id"] in ntm:
+        if r["passage_id"] in site_by:
+            arr = site_by[r["passage_id"]]
+            # 同页同字的重复位点靠「繫於某字下」区分——不靠序号，读者才知道注的是哪一句
+            lines = []
+            for s in arr:
+                loc = (s.get("anchor_before") or "")[-3:]
+                lines.append(f"{s['page'] or '—'} · {s['text']}" + (f" · 繫「{loc}」下" if loc else ""))
+            lab = f"行间小字（明嘉靖本，{len(arr)} 处）" if len(arr) > 1 else "行间小字（明嘉靖本）"
+            notes[str(n)] = {lab: "\n".join(lines)}
+        elif r["passage_id"] in ntm:
+            # 无位点记录者退回连写态（本包 86 处已全覆盖 57 条，此分支仅兜底）
             notes[str(n)] = {"音释（行间小字，明嘉靖本）": ntm[r["passage_id"]]}
 
     fac = [
@@ -240,7 +258,8 @@ def build_lingshu():
             "skel": {"id": "lingshu", "名称": "灵枢 81 篇", "编号空间": "LS",
                      "条数": len(items), "分层": True, "子层": "段落（发言轮次）"},
             "caveat": "本区只有一版正文（明嘉靖十二卷转录，2026-11-27 入库，未与影印逐字核）。"
-                      "音释 57 条 / 250 字，判「部分」——p043/p076/p108 等小注存疑。"
+                      "行间小字已位点化：57 条经文内共 86 处，一处一行，带影印页位（p###r/l）。"
+                      "其中 20 处影印不可辨（□ 23 字，判 illegible）、11 处类目未定——判「部分」，一个字不补。"
                       "三份影印在库但未转录，故不构成多版对照。",
         },
     }

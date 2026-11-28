@@ -535,7 +535,7 @@ function select(n){
   if (nts) for (const vn of Object.keys(nts)){
     const ps = String(nts[vn]).split('\n').filter(x=>x.trim());
     notesC.push(`<div class="card" style="border-left:3px solid var(--gold)">
-      <div class="ch"><span class="vn">${esc(vn)}</span><span class="pg">${ps.length} 段</span></div>
+      <div class="ch"><span class="vn">${esc(vn)}</span><span class="pg">${ps.length} 行</span></div>
       <div class="cb2" style="font-size:13.5px;line-height:1.85">${ps.map(esc).join('<br>')}</div></div>`);
   }
   const cards = have.concat(notesC, none);
@@ -616,8 +616,10 @@ function syncZhuBar(){
   const zh = its.reduce((a,it)=>a+(((D.notes||{})[String(it.n)])?1:0), 0);
   const s = $('#zhu-sel');
   if (s && s.value !== String(zhuIdx)) s.value = String(zhuIdx);
-  $('#zhu-cnt').textContent = `${its.length} 条 · 有注 ${zh} 条 · 注 ${its.reduce((a,it)=>
-    { const n=(D.notes||{})[String(it.n)]; return a + (n?Object.values(n).join('').length:0); },0)} 字`;
+  // 不报「注 X 字」：注文行里含页位与锚点文字，算出来是假数。报条数与处数，可核。
+  const nline = its.reduce((a,it)=>{ const n=(D.notes||{})[String(it.n)]; return a +
+    (n ? Object.values(n).join('\n').split('\n').filter(x=>x.trim()).length : 0); }, 0);
+  $('#zhu-cnt').textContent = `${its.length} 条 · 有注 ${zh} 条 · 共 ${nline} 处`;
   $('#zhu-prev').disabled = zhuIdx <= 0;
   $('#zhu-next').disabled = zhuIdx >= chs.length-1;
 }
