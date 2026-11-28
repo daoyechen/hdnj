@@ -918,6 +918,186 @@
     "witness": "",
     "evidence": "排印点校；604 页 / 391×590pt；与库内 605 页本同名异件（sha256 6214a53c…），2026-11-28 自本机 C2 补入 NAS，读回哈希一致"
    }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第01册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第01册.pdf",
+   "name": "第01册.pdf",
+   "size": 24763282,
+   "md5": "ca68f61007fdb3acbd7da988f7a27c19",
+   "sha256": "444d53886bd558fd6108708e65ed6257deb4ec77179406afee2d7b4d3a47b366",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（日本国立公文书馆藏，M20160914 影像）第 1 册",
+    "witness": "",
+    "evidence": "卷目页作十二卷编次（上古天真論一…五藏別論十一）；水印「國立公文書館」；JBIG2 编码，CoreGraphics 不能渲染，用 gs 转码可读；题衔未逐叶核"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第02册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第02册.pdf",
+   "name": "第02册.pdf",
+   "size": 21788113,
+   "md5": "94a4494ff402b6dcb9601d447d68da0c",
+   "sha256": "266e04d1b090c0a1d1cb004541dc899a9307dc5af183364be5cfb59b348e6a97",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（内阁文库藏）第 2 册",
+    "witness": "",
+    "evidence": "同第 1 册；册次按 M20160914 影像编号排序，未核册内起讫"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第03册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第03册.pdf",
+   "name": "第03册.pdf",
+   "size": 18735698,
+   "md5": "338977da3513631f643af092215ec0f8",
+   "sha256": "b918afdb89340d0e0a6cc613bb6f37aaca88141afba3e42e63ade97788f29827",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（内阁文库藏）第 3 册",
+    "witness": "",
+    "evidence": "同第 1 册"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第04册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第04册.pdf",
+   "name": "第04册.pdf",
+   "size": 19814155,
+   "md5": "ce17a4b3983f563e577661f2afacf1d4",
+   "sha256": "310d18cac1c341b2eab3adef433bf8e4928f79335a645593b079ea6df6ac7d95",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（内阁文库藏）第 4 册",
+    "witness": "",
+    "evidence": "同第 1 册"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第05册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第05册.pdf",
+   "name": "第05册.pdf",
+   "size": 13270713,
+   "md5": "8a13e1c3861503af6d52e6cb913f6fb4",
+   "sha256": "81c084c12d553a2ed0a9805e4a6bbd0e10017bde7e28b12a104bb137c44e9c36",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（内阁文库藏）第 5 册",
+    "witness": "",
+    "evidence": "同第 1 册"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第06册.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/素问十二卷_内阁文库/第06册.pdf",
+   "name": "第06册.pdf",
+   "size": 19882728,
+   "md5": "92980361d44796f97be4872f98de2654",
+   "sha256": "0e226166444b2e5a6c2b6b10f6543123081c5e24ff79ef6e213cfc041d7027d0",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问 十二卷本（内阁文库藏）第 6 册",
+    "witness": "",
+    "evidence": "同第 1 册"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/遗篇/黄帝内经素问遗篇.一册.元刻本.国图藏.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/遗篇/黄帝内经素问遗篇.一册.元刻本.国图藏.pdf",
+   "name": "黄帝内经素问遗篇.一册.元刻本.国图藏.pdf",
+   "size": 5900635,
+   "md5": "7bdaf29d239ff98e51a7d17698d2698f",
+   "sha256": "313a49caa7e3deceb0b3be75b85050fec6c81ba544bfc3da2881faa86b99c087",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问遗篇 一册全 元刻本（国图藏，蒋氏/黄氏士礼居旧藏）",
+    "witness": "",
+    "evidence": "封面题「元刻舊本 黃帝內經素問遺篇 一冊全」，题记「虞山蔣氏珍藏善本」「味經書屋張氏得此」「邵城黃氏士禮居珍藏」；国图水印；45 页"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/遗篇/黄帝内经素问遗篇.明建阳熊宗立刊本.国图藏.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/01_原刻影印/素问/遗篇/黄帝内经素问遗篇.明建阳熊宗立刊本.国图藏.pdf",
+   "name": "黄帝内经素问遗篇.明建阳熊宗立刊本.国图藏.pdf",
+   "size": 17291341,
+   "md5": "9caf9e88eb9952807af4d04788b541c8",
+   "sha256": "3ceaadf8fc9eb3cf2dc53c20eee64604adfcd8b59d955ca7b66b31edb7cd19c4",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "素问遗篇 明建阳熊宗立刊本（国图藏）",
+    "witness": "",
+    "evidence": "仅据文件名与内页版式（白文无注、四周单边）；未见牌记，题衔未核；48 页；待逐叶核版本身份"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/梅花版古籍丛书 灵枢经.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/梅花版古籍丛书 灵枢经.pdf",
+   "name": "梅花版古籍丛书 灵枢经.pdf",
+   "size": 5136105,
+   "md5": "162e3a5590d675f948259c998626dac9",
+   "sha256": "ef4af850558e796e7992ec8d826e42d14d1436e8f27eeeb05c81622969745b06",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "灵枢",
+    "edition": "灵枢经 梅花版丛书 排印本（人民卫生出版社）",
+    "witness": "",
+    "evidence": "封面梅花图 + 「人民衛生出版社」印；165 页；NAS 原无灵枢排印本，此为第一部；可作校读参照"
+   }
+  },
+  {
+   "path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/梅花版古籍丛书 黄帝内经素问（高清扫描本）.pdf",
+   "resolved_path": "/Volumes/189XXXX8728/学习/02医/黄帝内经/02_排印点校/梅花版古籍丛书 黄帝内经素问（高清扫描本）.pdf",
+   "name": "梅花版古籍丛书 黄帝内经素问（高清扫描本）.pdf",
+   "size": 38044471,
+   "md5": "3e323802bae4946d0e80e3819a94915d",
+   "sha256": "dc46236ce73fe6e4dcc7aba0218806bf6d87722cd6f223128455b23137e22963",
+   "storage": "nas",
+   "nas_verified": true,
+   "independent_evidence": false,
+   "active_tasks": [],
+   "identity": {
+    "work": "素问",
+    "edition": "顾从德本排印点校本（梅花版，人卫 1963）——1224×1845 高清扫描",
+    "witness": "",
+    "evidence": "与库内 605 页 595×841 本同书异扫描；本件分辨率高一倍，可作转录底本；两件并存，不互校"
+   }
   }
  ],
  "processing_records": [],
