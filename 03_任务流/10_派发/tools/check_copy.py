@@ -8,7 +8,9 @@
   C1  W1 骨架去掉空白后，是交回件的**子串**——不同版本不可能整篇原文包含另一版本；
       抄完加几段再交，照样命中。
   C2  两文相似率 ≥ 0.99 且差异块 ≤ 3——等同改写。
-  C3  高频版本用字与 W1 完全同分布：大/太、岐/歧 两组的计数**逐项相等**，
+  C3  只换字不换文：长度与 W1 相等、插入=删除=0、差异块 ≥5
+      （不同版本不可能整篇一字不增不减；合格件 71 篇是 265 替换 + 81 插入 + 107 删除）
+  C4  高频版本用字与 W1 完全同分布：大/太、岐/歧 两组的计数**逐项相等**，
       而熊本与顾本在这两组上系统性不同（熊本多「大」、岐歧混用）。
 
 输出一张表；退出码 0=PASS，1=FAIL。
@@ -42,12 +44,17 @@ def main():
         ratio = sm.ratio()
         blocks = sum(1 for t, i1, i2, j1, j2 in sm.get_opcodes() if t != "equal")
         sub = w1 in out
+        ins = sum(j2 - j1 for t, i1, i2, j1, j2 in sm.get_opcodes() if t == "insert")
+        dele = sum(i2 - i1 for t, i1, i2, j1, j2 in sm.get_opcodes() if t == "delete")
+        pure = (len(out) == len(w1)) and ins == 0 and dele == 0 and blocks >= 5
         same_counts = all(out.count(c) == w1.count(c) for c in "大太岐歧")
         verdict = []
         if sub:
             verdict.append("W1 整段含于件内")
         if ratio >= 0.99 and blocks <= 3:
             verdict.append(f"相似率 {ratio:.4f}、差异块 {blocks}")
+        if pure:
+            verdict.append(f"长度相同·零增删·差异块 {blocks}（换字不换文）")
         if same_counts:
             verdict.append("大/太·岐/歧 计数与 W1 逐项相等")
         if verdict:
