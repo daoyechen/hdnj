@@ -67,15 +67,17 @@ def main():
     gate("P2 无产物", not wk, f"包内混入承接人目录：{wk[:4]}" if wk else "干净")
 
     # P3 影印是否送到
-    has_pdf = any(n.lower().endswith(".pdf") for n in names)
+    # 原件可以是 PDF，也可以是切好的页图（PNG/JPG）——都算「送到」
+    IMG = (".pdf", ".png", ".jpg", ".jpeg", ".tif", ".tiff")
+    has_pdf = any(n.lower().endswith(IMG) for n in names)
     md = {n: blobs[n].decode("utf-8", "ignore") for n in names if n.endswith(".md")}
     mentions = {n: t for n, t in md.items()
                 if re.search(r"影印|PDF|你手里那份|熊本_p|另传", t)}
     if not mentions:
         gate("P3 输入自足", True, "说明未涉及影印/PDF")
     elif has_pdf:
-        pdfs = [n for n in names if n.lower().endswith(".pdf")]
-        gate("P3 输入自足", True, f"包内含 {len(pdfs)} 个 PDF：{[os.path.basename(p) for p in pdfs]}")
+        orig = [n for n in names if n.lower().endswith(IMG)]
+        gate("P3 输入自足", True, f"包内含 {len(orig)} 个原件（PDF/页图）：{[os.path.basename(p) for p in orig][:4]}")
     else:
         ok = all(re.search(r"随包另传|同批", t) for t in mentions.values())
         miss = [n for n, t in mentions.items() if not re.search(r"随包另传|同批", t)]
