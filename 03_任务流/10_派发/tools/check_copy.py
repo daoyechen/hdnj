@@ -47,7 +47,11 @@ def main():
         ins = sum(j2 - j1 for t, i1, i2, j1, j2 in sm.get_opcodes() if t == "insert")
         dele = sum(i2 - i1 for t, i1, i2, j1, j2 in sm.get_opcodes() if t == "delete")
         pure = (len(out) == len(w1)) and ins == 0 and dele == 0 and blocks >= 5
-        same_counts = all(out.count(c) == w1.count(c) for c in "大太岐歧")
+        # 四项全为 0 时「相等」没有意义，不算信号
+        # 只在「太」或「岐/歧」确有出现时才作信号：熊本这两个字与顾本系统性不同；
+        # 「大」单字太常见（大小、大夫），不单独作依据。
+        signal = (w1.count("太") > 0) or (w1.count("岐") + w1.count("歧") > 0)
+        same_counts = signal and all(out.count(c) == w1.count(c) for c in "大太岐歧")
         verdict = []
         if sub:
             verdict.append("W1 整段含于件内")
